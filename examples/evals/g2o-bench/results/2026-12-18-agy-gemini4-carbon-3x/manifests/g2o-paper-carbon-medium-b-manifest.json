@@ -1,9 +1,9 @@
 {
   "startedAt": "2026-12-17T06:19:57.753Z",
-  "updatedAt": "2026-12-18T11:37:50.497Z",
+  "updatedAt": "2026-12-18T11:46:35.453Z",
   "status": "running",
   "pauseReason": "Free disk 2083 MiB < 2500 MiB floor",
-  "maxPeakRssMb": 354,
+  "maxPeakRssMb": 356,
   "lastWatchdog": {
     "at": "2026-12-17T06:19:58.846Z",
     "diskAvailMb": 2083,
@@ -2093,6 +2093,98 @@
         "outputTokens": 11087,
         "runId": "g2o_mxsws5zg_7e8208",
         "recordedAt": "2026-12-18T11:37:50.497Z"
+      },
+      "litsearch-239": {
+        "goalId": "litsearch-239",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"hierarchical transformer for task oriented dialog systems\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are 5 relevant papers from Hugging Face Papers, ordered from most relevant first:\n\n1. **User Satisfaction Estimation with Sequential Dialogue Act Modeling in Goal-oriented Conversational Systems** (arXiv: `2202.02912`)\n   - Introduces **USDA**, which uses a **Hierarchical Transformer** architecture to jointly model utterance-level representations and sequential dialogue act dynamics in goal-oriented (task-oriented) dialogue systems.\n\n2. **Hierarchical Pre-training for Sequence Labelling in Spoken Dialog** (arXiv: `2009.11152`)\n   - Investigates **hierarchical Transformer encoders** (combining utterance-level and dialogue-level Transformer layers) pre-trained on dialogue corpora, demonstrating strong performance and parameter efficiency on spoken/task-oriented dialogue sequence labeling tasks such as dialogue act recognition.\n\n3. **Prompt-based Generative Approach towards Multi-Hierarchical Medical Dialogue State Tracking** (arXiv: `2203.09946`)\n   - Incorporates **multi-hierarchical state structures** into a Transformer-based generative language model via structured prompts to improve dialogue state tracking (DST) in task-oriented medical dialogues, particularly in low-resource settings.\n\n4. **DialoKG: Knowledge-Structure Aware Task-Oriented Dialogue Generation** (arXiv: `2204.09149`)\n   - Enhances Transformer-based task-oriented dialogue generation by injecting structural knowledge representations through structure-aware embeddings and structure-guided weighted attention masking within the Transformer.\n\n5. **Context-Agent: Dynamic Discourse Trees for Non-Linear Dialogue** (arXiv: `2604.05552`)\n   - Models multi-turn dialogue history as a **hierarchical dynamic discourse tree** rather than a flat token sequence, improving conversation management and task completion in Transformer-based large language models.",
+        "assistantMessages": [
+          "Here are 5 relevant papers from Hugging Face Papers, ordered from most relevant first:\n\n1. **User Satisfaction Estimation with Sequential Dialogue Act Modeling in Goal-oriented Conversational Systems** (arXiv: `2202.02912`)\n   - Introduces **USDA**, which uses a **Hierarchical Transformer** architecture to jointly model utterance-level representations and sequential dialogue act dynamics in goal-oriented (task-oriented) dialogue systems.\n\n2. **Hierarchical Pre-training for Sequence Labelling in Spoken Dialog** (arXiv: `2009.11152`)\n   - Investigates **hierarchical Transformer encoders** (combining utterance-level and dialogue-level Transformer layers) pre-trained on dialogue corpora, demonstrating strong performance and parameter efficiency on spoken/task-oriented dialogue sequence labeling tasks such as dialogue act recognition.\n\n3. **Prompt-based Generative Approach towards Multi-Hierarchical Medical Dialogue State Tracking** (arXiv: `2203.09946`)\n   - Incorporates **multi-hierarchical state structures** into a Transformer-based generative language model via structured prompts to improve dialogue state tracking (DST) in task-oriented medical dialogues, particularly in low-resource settings.\n\n4. **DialoKG: Knowledge-Structure Aware Task-Oriented Dialogue Generation** (arXiv: `2204.09149`)\n   - Enhances Transformer-based task-oriented dialogue generation by injecting structural knowledge representations through structure-aware embeddings and structure-guided weighted attention masking within the Transformer.\n\n5. **Context-Agent: Dynamic Discourse Trees for Non-Linear Dialogue** (arXiv: `2604.05552`)\n   - Models multi-turn dialogue history as a **hierarchical dynamic discourse tree** rather than a flat token sequence, improving conversation management and task completion in Transformer-based large language models."
+        ],
+        "toolCalls": 20,
+        "toolErrors": 5,
+        "toolErrorPreview": "Input validation error: Invalid arguments for tool hf_fs: operations: Invalid input: expected array, received undefined",
+        "latencyMs": 190730,
+        "inputTokens": 71288,
+        "outputTokens": 6447,
+        "runId": "g2o_mxswz7ia_85b719",
+        "recordedAt": "2026-12-18T11:41:54.984Z"
+      },
+      "litsearch-245": {
+        "goalId": "litsearch-245",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"towards open-domain topic classification\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are 5 relevant papers investigating BERT/encoder-based classifiers and Wikipedia data for open-domain zero-shot text classification, ordered from most relevant first:\n\n1. **NatCat: Weakly Supervised Text Classification with Naturally Annotated Resources** (`arXiv:2009.14335`)\n   - *Relevance:* Directly investigates training BERT/RoBERTa-based text classifiers on large-scale Wikipedia data (pairing Wikipedia articles with their category hierarchies, alongside other naturally annotated web resources) to perform open-domain zero-shot text classification.\n\n2. **Zero-Shot Text Classification via Self-Supervised Tuning** (`arXiv:2305.11442`)\n   - *Relevance:* Proposes self-supervised tuning (using a First Sentence Prediction objective) to train encoder/BERT-family pre-trained language models on unlabeled Wikipedia paragraphs for zero-shot text classification across diverse, unseen open-domain tasks.\n\n3. **Benchmarking Zero-shot Text Classification: Datasets, Evaluation and Entailment Approach** (`arXiv:1909.00161`)\n   - *Relevance:* Formulates open-domain zero-shot text classification as a textual entailment problem and trains BERT-based classifiers on entailment datasets (including Wikipedia-derived FEVER and MNLI) to classify unseen labels across topics, emotions, and situations.\n\n4. **Retrieval Augmented Zero-Shot Text Classification** (`arXiv:2406.15241`)\n   - *Relevance:* Introduces QZero, which leverages Wikipedia categories to enrich query representations for contextual/BERT-based and embedding classifiers in zero-shot text classification across diverse domains.\n\n5. **The Benefits of Label-Description Training for Zero-Shot Text Classification** (`arXiv:2305.02239`)\n   - *Relevance:* Investigates training encoder/BERT-family classifiers with descriptive label information to improve zero-shot text classification accuracy and generalization to unseen domains.",
+        "assistantMessages": [
+          "Here are 5 relevant papers investigating BERT/encoder-based classifiers and Wikipedia data for open-domain zero-shot text classification, ordered from most relevant first:\n\n1. **NatCat: Weakly Supervised Text Classification with Naturally Annotated Resources** (`arXiv:2009.14335`)\n   - *Relevance:* Directly investigates training BERT/RoBERTa-based text classifiers on large-scale Wikipedia data (pairing Wikipedia articles with their category hierarchies, alongside other naturally annotated web resources) to perform open-domain zero-shot text classification.\n\n2. **Zero-Shot Text Classification via Self-Supervised Tuning** (`arXiv:2305.11442`)\n   - *Relevance:* Proposes self-supervised tuning (using a First Sentence Prediction objective) to train encoder/BERT-family pre-trained language models on unlabeled Wikipedia paragraphs for zero-shot text classification across diverse, unseen open-domain tasks.\n\n3. **Benchmarking Zero-shot Text Classification: Datasets, Evaluation and Entailment Approach** (`arXiv:1909.00161`)\n   - *Relevance:* Formulates open-domain zero-shot text classification as a textual entailment problem and trains BERT-based classifiers on entailment datasets (including Wikipedia-derived FEVER and MNLI) to classify unseen labels across topics, emotions, and situations.\n\n4. **Retrieval Augmented Zero-Shot Text Classification** (`arXiv:2406.15241`)\n   - *Relevance:* Introduces QZero, which leverages Wikipedia categories to enrich query representations for contextual/BERT-based and embedding classifiers in zero-shot text classification across diverse domains.\n\n5. **The Benefits of Label-Description Training for Zero-Shot Text Classification** (`arXiv:2305.02239`)\n   - *Relevance:* Investigates training encoder/BERT-family classifiers with descriptive label information to improve zero-shot text classification accuracy and generalization to unseen domains."
+        ],
+        "toolCalls": 20,
+        "toolErrors": 5,
+        "toolErrorPreview": "Input validation error: Invalid arguments for tool hf_fs: operations: Invalid input: expected array, received undefined",
+        "latencyMs": 242489,
+        "inputTokens": 68062,
+        "outputTokens": 18924,
+        "runId": "g2o_mxswz7ia_85b719",
+        "recordedAt": "2026-12-18T11:41:54.984Z"
+      },
+      "litsearch-275": {
+        "goalId": "litsearch-275",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"paradetox: detoxification with parallel data\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are the 5 most relevant papers introducing parallel datasets of toxic sentences paired with their non-toxic paraphrased counterparts for text detoxification (most relevant first), along with their corresponding Hugging Face datasets:\n\n1. **ParaDetox: Detoxification with Parallel Data** *(ACL 2022, `2022.acl-long.469`; no arXiv ID)*\n   - Introduces **ParaDetox** (`s-nlp/paradetox` on Hugging Face), the foundational English parallel detoxification corpus containing 11,939 toxic sentences paired with 19,766 human-written non-toxic paraphrases, as well as a pipeline for distilling toxic–neutral sentence pairs from existing paraphrase corpora.\n\n2. **MultiParaDetox: Extending Text Detoxification with Parallel Data to New Languages** *(arXiv: `2404.02037`)*\n   - Extends the ParaDetox crowdsourced toxic-to-neutral paraphrase collection pipeline to multiple languages, releasing parallel datasets on Hugging Face including Russian (`s-nlp/ru_paradetox`), Spanish (`textdetox/es_paradetox`), and Ukrainian (`textdetox/uk_paradetox`).\n\n3. **Multilingual and Explainable Text Detoxification with Parallel Corpora** *(arXiv: `2412.11691`)*\n   - Expands parallel toxic and non-toxic sentence corpora (`toxic_sentence` / `neutral_sentence` pairs) to 9 languages (`textdetox/multilingual_paradetox` on Hugging Face) and provides explainable feature analyses of toxic vs. detoxified sentences.\n\n4. **SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators** *(arXiv: `2502.06394`)*\n   - Introduces **SynthDetoxM** (`s-nlp/synthdetoxm` on Hugging Face), a parallel text detoxification dataset of 16,000 high-quality toxic and detoxified sentence pairs across German, French, Spanish, and Russian.\n\n5. **LLM in the Loop: Creating the PARADEHATE Dataset for Hate Speech Detoxification** *(arXiv: `2506.01484`)*\n   - Replicates the ParaDetox pipeline using an LLM-in-the-loop setup to construct **PARADEHATE** (`ScaDSAI/ParaDeHate` on Hugging Face), a benchmark of 8,276 parallel hate/non-hate paraphrased text pairs.",
+        "assistantMessages": [
+          "Here are the 5 most relevant papers introducing parallel datasets of toxic sentences paired with their non-toxic paraphrased counterparts for text detoxification (most relevant first), along with their corresponding Hugging Face datasets:\n\n1. **ParaDetox: Detoxification with Parallel Data** *(ACL 2022, `2022.acl-long.469`; no arXiv ID)*\n   - Introduces **ParaDetox** (`s-nlp/paradetox` on Hugging Face), the foundational English parallel detoxification corpus containing 11,939 toxic sentences paired with 19,766 human-written non-toxic paraphrases, as well as a pipeline for distilling toxic–neutral sentence pairs from existing paraphrase corpora.\n\n2. **MultiParaDetox: Extending Text Detoxification with Parallel Data to New Languages** *(arXiv: `2404.02037`)*\n   - Extends the ParaDetox crowdsourced toxic-to-neutral paraphrase collection pipeline to multiple languages, releasing parallel datasets on Hugging Face including Russian (`s-nlp/ru_paradetox`), Spanish (`textdetox/es_paradetox`), and Ukrainian (`textdetox/uk_paradetox`).\n\n3. **Multilingual and Explainable Text Detoxification with Parallel Corpora** *(arXiv: `2412.11691`)*\n   - Expands parallel toxic and non-toxic sentence corpora (`toxic_sentence` / `neutral_sentence` pairs) to 9 languages (`textdetox/multilingual_paradetox` on Hugging Face) and provides explainable feature analyses of toxic vs. detoxified sentences.\n\n4. **SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators** *(arXiv: `2502.06394`)*\n   - Introduces **SynthDetoxM** (`s-nlp/synthdetoxm` on Hugging Face), a parallel text detoxification dataset of 16,000 high-quality toxic and detoxified sentence pairs across German, French, Spanish, and Russian.\n\n5. **LLM in the Loop: Creating the PARADEHATE Dataset for Hate Speech Detoxification** *(arXiv: `2506.01484`)*\n   - Replicates the ParaDetox pipeline using an LLM-in-the-loop setup to construct **PARADEHATE** (`ScaDSAI/ParaDeHate` on Hugging Face), a benchmark of 8,276 parallel hate/non-hate paraphrased text pairs."
+        ],
+        "toolCalls": 14,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 274858,
+        "inputTokens": 132275,
+        "outputTokens": 13091,
+        "runId": "g2o_mxsx4g5k_43aafc",
+        "recordedAt": "2026-12-18T11:46:35.453Z"
+      },
+      "litsearch-295": {
+        "goalId": "litsearch-295",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"memory-efficient transformers via top-k attention\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are the most relevant papers addressing approaches to lower the computational demands of standard (\"vanilla\") Transformer attention and memory-saving techniques based on selective per-query key-value pairing, listed most relevant first:\n\n1. **Memory-efficient Transformers via Top-k Attention** (arXiv: `2106.06899`)\n   - *Relevance:* Directly explores a memory-saving approximation to vanilla dot-product attention by processing queries in chunks and selecting only the top-$k$ scoring key-value pairs for each query (as well as casting feed-forward layers into a query-key-value top-$k$ framework). This reduces memory usage from quadratic to linear in sequence length while acting as a drop-in replacement without corrective pre-training.\n\n2. **Efficient Transformers: A Survey** (arXiv: `2009.06732`)\n   - *Relevance:* Comprehensively surveys and categorizes the main approaches proposed to lower the quadratic computational and memory demands of basic Transformer attention—including fixed/sliding-window sparse patterns (e.g., Sparse Transformer, Longformer, Big Bird), learnable/content-based sparsity (e.g., Reformer, Routing Transformer), low-rank projections (e.g., Linformer), and kernel-based linear approximations (e.g., Performer).\n\n3. **Efficient Content-Based Sparse Attention with Routing Transformers** (arXiv: `2003.05997`)\n   - *Relevance:* Reduces self-attention compute and memory complexity from $O(n^2 d)$ to $O(n^{1.5} d)$ via online $k$-means clustering, dynamically routing queries so each query selectively attends only to key-value pairs assigned to the same content cluster.\n\n4. **Reformer: The Efficient Transformer** (arXiv: `2001.04451`)\n   - *Relevance:* Lowers attention complexity from $O(L^2)$ to $O(L \\log L)$ and substantially reduces memory footprint by using locality-sensitive hashing (LSH) to selectively pair queries with nearby keys/values within shared hash buckets, combined with reversible residual layers.\n\n5. **RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval** (arXiv: `2409.10516`)\n   - *Relevance:* Cuts both attention computation and GPU memory usage during long-context inference by offloading the KV cache to an attention-aware approximate nearest-neighbor index and selectively retrieving only the most relevant (1–3%) key-value pairs for each query.",
+        "assistantMessages": [
+          "Here are the most relevant papers addressing approaches to lower the computational demands of standard (\"vanilla\") Transformer attention and memory-saving techniques based on selective per-query key-value pairing, listed most relevant first:\n\n1. **Memory-efficient Transformers via Top-k Attention** (arXiv: `2106.06899`)\n   - *Relevance:* Directly explores a memory-saving approximation to vanilla dot-product attention by processing queries in chunks and selecting only the top-$k$ scoring key-value pairs for each query (as well as casting feed-forward layers into a query-key-value top-$k$ framework). This reduces memory usage from quadratic to linear in sequence length while acting as a drop-in replacement without corrective pre-training.\n\n2. **Efficient Transformers: A Survey** (arXiv: `2009.06732`)\n   - *Relevance:* Comprehensively surveys and categorizes the main approaches proposed to lower the quadratic computational and memory demands of basic Transformer attention—including fixed/sliding-window sparse patterns (e.g., Sparse Transformer, Longformer, Big Bird), learnable/content-based sparsity (e.g., Reformer, Routing Transformer), low-rank projections (e.g., Linformer), and kernel-based linear approximations (e.g., Performer).\n\n3. **Efficient Content-Based Sparse Attention with Routing Transformers** (arXiv: `2003.05997`)\n   - *Relevance:* Reduces self-attention compute and memory complexity from $O(n^2 d)$ to $O(n^{1.5} d)$ via online $k$-means clustering, dynamically routing queries so each query selectively attends only to key-value pairs assigned to the same content cluster.\n\n4. **Reformer: The Efficient Transformer** (arXiv: `2001.04451`)\n   - *Relevance:* Lowers attention complexity from $O(L^2)$ to $O(L \\log L)$ and substantially reduces memory footprint by using locality-sensitive hashing (LSH) to selectively pair queries with nearby keys/values within shared hash buckets, combined with reversible residual layers.\n\n5. **RetrievalAttention: Accelerating Long-Context LLM Inference via Vector Retrieval** (arXiv: `2409.10516`)\n   - *Relevance:* Cuts both attention computation and GPU memory usage during long-context inference by offloading the KV cache to an attention-aware approximate nearest-neighbor index and selectively retrieving only the most relevant (1–3%) key-value pairs for each query."
+        ],
+        "toolCalls": 15,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 277323,
+        "inputTokens": 192072,
+        "outputTokens": 18394,
+        "runId": "g2o_mxsx4g5k_43aafc",
+        "recordedAt": "2026-12-18T11:46:35.453Z"
       }
     },
     "pubmedqa-pubmed": {},
@@ -2643,6 +2735,34 @@
       "status": "done",
       "wallMs": 328533,
       "peakRssMb": 349,
+      "goals": 2,
+      "passed": 0,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T11:41:54.984Z",
+      "phase": "sweep",
+      "suiteId": "litsearch-huggingface",
+      "runId": "g2o_mxswz7ia_85b719",
+      "status": "done",
+      "wallMs": 244453,
+      "peakRssMb": 352,
+      "goals": 2,
+      "passed": 0,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T11:46:35.453Z",
+      "phase": "sweep",
+      "suiteId": "litsearch-huggingface",
+      "runId": "g2o_mxsx4g5k_43aafc",
+      "status": "done",
+      "wallMs": 280437,
+      "peakRssMb": 356,
       "goals": 2,
       "passed": 0,
       "leftovers": [],
