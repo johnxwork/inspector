@@ -1,9 +1,9 @@
 {
   "startedAt": "2026-12-17T06:19:57.753Z",
-  "updatedAt": "2026-12-18T11:51:23.976Z",
+  "updatedAt": "2026-12-18T11:56:22.554Z",
   "status": "running",
   "pauseReason": "Free disk 2083 MiB < 2500 MiB floor",
-  "maxPeakRssMb": 357,
+  "maxPeakRssMb": 358,
   "lastWatchdog": {
     "at": "2026-12-17T06:19:58.846Z",
     "diskAvailMb": 2083,
@@ -2231,6 +2231,52 @@
         "outputTokens": 17610,
         "runId": "g2o_mxsxagk9_c45bd6",
         "recordedAt": "2026-12-18T11:51:23.976Z"
+      },
+      "litsearch-321": {
+        "goalId": "litsearch-321",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"summary-oriented vision modeling for multimodal abstractive summarization\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are 5 relevant papers on incorporating visual data (such as document layout, images, slides, and video frames) into the text summarization process, ordered from most relevant first:\n\n1. **LoRaLay: A Multilingual and Multimodal Dataset for Long Range and Layout-Aware Summarization** (arXiv: `2301.11312`)  \n   Investigates how incorporating 2D visual and layout cues from PDF documents improves long-document text summarization over plain-text inputs. The authors augment standard English summarization benchmarks (arXiv and PubMed) with visual/layout data, introduce four new multilingual datasets, and show that combining layout-aware visual representations with long-range text summarizers improves summarization quality.\n\n2. **Hierarchical3D Adapters for Long Video-to-text Summarization** (arXiv: `2210.04829`)  \n   Studies how to augment a pre-trained textual summarizer (BART) with visual and multimodal features to generate multi-sentence text summaries of hour-long TV episodes (`SummScreen3D`). Using parameter-efficient hierarchical adapter layers, it demonstrates that incorporating visual data improves both salient content selection and final textual summary quality compared to text-only models.\n\n3. **Multimodal Abstractive Summarization for How2 Videos** (arXiv: `1906.07901`)  \n   Explores integrating sequential visual action features with text transcripts using multi-source sequence-to-sequence models and hierarchical cross-modal attention to produce abstractive text summaries on the How2 dataset, showing gains in ROUGE-L, semantic adequacy (Content F1), and human-evaluated informativeness and coherence over text-only summarization.\n\n4. **Summarization of Multimodal Presentations with Vision-Language Models: Study of the Effect of Modalities and Structure** (arXiv: `2504.10049`)  \n   Systematically analyzes the impact of adding visual modalities (extracted presentation slides vs. raw video) alongside speech transcripts when generating textual summaries with Vision-Language Models, finding that structured, time-aligned interleaving of visual slides and text transcripts yields the best summarization performance.\n\n5. **Align and Attend: Multimodal Summarization with Dual Contrastive Losses** (arXiv: `2303.07284`)  \n   Proposes A2Summ, a unified multimodal transformer with alignment-guided self-attention and dual contrastive losses that explicitly models cross-modal and temporal correspondences between visual inputs (images/video) and text documents/transcripts (evaluated on CNN, Daily Mail, and the BLiSS dataset) to improve summary extraction.",
+        "assistantMessages": [
+          "Here are 5 relevant papers on incorporating visual data (such as document layout, images, slides, and video frames) into the text summarization process, ordered from most relevant first:\n\n1. **LoRaLay: A Multilingual and Multimodal Dataset for Long Range and Layout-Aware Summarization** (arXiv: `2301.11312`)  \n   Investigates how incorporating 2D visual and layout cues from PDF documents improves long-document text summarization over plain-text inputs. The authors augment standard English summarization benchmarks (arXiv and PubMed) with visual/layout data, introduce four new multilingual datasets, and show that combining layout-aware visual representations with long-range text summarizers improves summarization quality.\n\n2. **Hierarchical3D Adapters for Long Video-to-text Summarization** (arXiv: `2210.04829`)  \n   Studies how to augment a pre-trained textual summarizer (BART) with visual and multimodal features to generate multi-sentence text summaries of hour-long TV episodes (`SummScreen3D`). Using parameter-efficient hierarchical adapter layers, it demonstrates that incorporating visual data improves both salient content selection and final textual summary quality compared to text-only models.\n\n3. **Multimodal Abstractive Summarization for How2 Videos** (arXiv: `1906.07901`)  \n   Explores integrating sequential visual action features with text transcripts using multi-source sequence-to-sequence models and hierarchical cross-modal attention to produce abstractive text summaries on the How2 dataset, showing gains in ROUGE-L, semantic adequacy (Content F1), and human-evaluated informativeness and coherence over text-only summarization.\n\n4. **Summarization of Multimodal Presentations with Vision-Language Models: Study of the Effect of Modalities and Structure** (arXiv: `2504.10049`)  \n   Systematically analyzes the impact of adding visual modalities (extracted presentation slides vs. raw video) alongside speech transcripts when generating textual summaries with Vision-Language Models, finding that structured, time-aligned interleaving of visual slides and text transcripts yields the best summarization performance.\n\n5. **Align and Attend: Multimodal Summarization with Dual Contrastive Losses** (arXiv: `2303.07284`)  \n   Proposes A2Summ, a unified multimodal transformer with alignment-guided self-attention and dual contrastive losses that explicitly models cross-modal and temporal correspondences between visual inputs (images/video) and text documents/transcripts (evaluated on CNN, Daily Mail, and the BLiSS dataset) to improve summary extraction."
+        ],
+        "toolCalls": 20,
+        "toolErrors": 8,
+        "toolErrorPreview": "Input validation error: Invalid arguments for tool hf_fs: operations: Invalid input: expected array, received undefined",
+        "latencyMs": 296291,
+        "inputTokens": 175386,
+        "outputTokens": 15170,
+        "runId": "g2o_mxsxgn87_a9d565",
+        "recordedAt": "2026-12-18T11:56:22.554Z"
+      },
+      "litsearch-340": {
+        "goalId": "litsearch-340",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"summary grounded conversation generation\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are up to 5 relevant papers on generating extended, coherent dialogues from brief summaries or outlines (most relevant first):\n\n1. **SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization** (`arXiv:2212.10465`) — Introduces a pipeline for distilling extended, coherent multi-turn social dialogues from short narrative summaries grounded in social commonsense triples.\n2. **PLACES: Prompting Language Models for Social Conversation Synthesis** (`arXiv:2302.03269`) — Synthesizes coherent, multi-turn two-party conversations conditioned on brief topic and background summaries.\n3. **Co-Writing Screenplays and Theatre Scripts with Language Models: An Evaluation by Industry Professionals** (`arXiv:2209.14958`) — Introduces Dramatron, which hierarchically expands a brief logline/summary into extended, coherent scene summaries and full multi-character scripts/dialogues.\n4. **Conversation Chronicles: Towards Diverse Temporal and Relational Dynamics in Multi-Session Conversations** (`arXiv:2310.13420`) — Generates extended, coherent multi-session dialogues conditioned on concise event summaries and speaker relationship dynamics.\n5. **Beyond Goldfish Memory: Long-Term Open-Domain Conversation** (`arXiv:2107.07567`) — Introduces Multi-Session Chat (MSC), conditioning long-term, coherent multi-session dialogue generation on concise conversation summaries.",
+        "assistantMessages": [
+          "Here are up to 5 relevant papers on generating extended, coherent dialogues from brief summaries or outlines (most relevant first):\n\n1. **SODA: Million-scale Dialogue Distillation with Social Commonsense Contextualization** (`arXiv:2212.10465`) — Introduces a pipeline for distilling extended, coherent multi-turn social dialogues from short narrative summaries grounded in social commonsense triples.\n2. **PLACES: Prompting Language Models for Social Conversation Synthesis** (`arXiv:2302.03269`) — Synthesizes coherent, multi-turn two-party conversations conditioned on brief topic and background summaries.\n3. **Co-Writing Screenplays and Theatre Scripts with Language Models: An Evaluation by Industry Professionals** (`arXiv:2209.14958`) — Introduces Dramatron, which hierarchically expands a brief logline/summary into extended, coherent scene summaries and full multi-character scripts/dialogues.\n4. **Conversation Chronicles: Towards Diverse Temporal and Relational Dynamics in Multi-Session Conversations** (`arXiv:2310.13420`) — Generates extended, coherent multi-session dialogues conditioned on concise event summaries and speaker relationship dynamics.\n5. **Beyond Goldfish Memory: Long-Term Open-Domain Conversation** (`arXiv:2107.07567`) — Introduces Multi-Session Chat (MSC), conditioning long-term, coherent multi-session dialogue generation on concise conversation summaries."
+        ],
+        "toolCalls": 20,
+        "toolErrors": 6,
+        "toolErrorPreview": "Input validation error: Invalid arguments for tool hf_fs: operations: Invalid input: expected array, received undefined",
+        "latencyMs": 170737,
+        "inputTokens": 45810,
+        "outputTokens": 7755,
+        "runId": "g2o_mxsxgn87_a9d565",
+        "recordedAt": "2026-12-18T11:56:22.554Z"
       }
     },
     "pubmedqa-pubmed": {},
@@ -2823,6 +2869,20 @@
       "status": "done",
       "wallMs": 288495,
       "peakRssMb": 357,
+      "goals": 2,
+      "passed": 0,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T11:56:22.554Z",
+      "phase": "sweep",
+      "suiteId": "litsearch-huggingface",
+      "runId": "g2o_mxsxgn87_a9d565",
+      "status": "done",
+      "wallMs": 298498,
+      "peakRssMb": 358,
       "goals": 2,
       "passed": 0,
       "leftovers": [],
