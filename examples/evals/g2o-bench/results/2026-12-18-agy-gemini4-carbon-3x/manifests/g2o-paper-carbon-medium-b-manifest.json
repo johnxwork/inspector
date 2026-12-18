@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-12-17T06:19:57.753Z",
-  "updatedAt": "2026-12-18T11:32:21.812Z",
+  "updatedAt": "2026-12-18T11:37:50.497Z",
   "status": "running",
   "pauseReason": "Free disk 2083 MiB < 2500 MiB floor",
   "maxPeakRssMb": 354,
@@ -2047,6 +2047,52 @@
         "outputTokens": 11022,
         "runId": "g2o_mxswn08v_35495c",
         "recordedAt": "2026-12-18T11:32:21.812Z"
+      },
+      "litsearch-216": {
+        "goalId": "litsearch-216",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"the power of scale for parameter-efficient prompt tuning\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are 5 relevant papers—ordered from most relevant first—that examine how prompt tuning with continuous/soft embeddings adapts pretrained language models to downstream tasks with minimal parameter updates:\n\n1. **The Power of Scale for Parameter-Efficient Prompt Tuning** (arXiv: `2104.08691`)\n   - *Summary:* Introduces and evaluates **prompt tuning**, which learns continuous \"soft prompts\" via backpropagation while keeping the entire pretrained language model frozen. Through scaling ablations on T5, it shows that soft prompt tuning closes the performance gap with full fine-tuning on downstream tasks (SuperGLUE) as model size reaches billions of parameters, while also improving domain-transfer robustness.\n\n2. **P-Tuning v2: Prompt Tuning Can Be Comparable to Fine-tuning Universally Across Scales and Tasks** (arXiv: `2110.07602`)\n   - *Summary:* Empirically examines where standard soft prompt tuning falls short (such as smaller pretrained models and hard sequence-labeling tasks) and demonstrates that deep continuous prompt tuning across layers matches full fine-tuning universally across model scales and downstream NLU benchmarks while tuning only 0.1%–3% of parameters.\n\n3. **Prefix-Tuning: Optimizing Continuous Prompts for Generation** (arXiv: `2101.00190`)\n   - *Summary:* Proposes optimizing small, task-specific continuous prompt vectors (\"virtual tokens\") prepended to transformer activations while keeping pretrained language model weights frozen. Evaluates GPT-2 and BART on downstream generation tasks, matching full fine-tuning performance while training ~0.1% of the parameters and improving low-data and out-of-domain generalization.\n\n4. **GPT Understands, Too** (arXiv: `2103.10385`)\n   - *Summary:* Introduces **P-tuning**, which replaces discrete text prompts with trainable continuous prompt embeddings to adapt pretrained language models (GPT and BERT) to downstream NLU tasks, achieving strong performance in both few-shot and supervised SuperGLUE evaluations.\n\n5. **Learning How to Ask: Querying LMs with Mixtures of Soft Prompts** (arXiv: `2104.06599`)\n   - *Summary:* Investigates optimizing continuous \"soft word\" embeddings (and mixtures of soft prompts) via gradient descent to elicit task-relevant knowledge from frozen pretrained language models, demonstrating substantial gains over discrete prompting with minimal training cost.",
+        "assistantMessages": [
+          "Here are 5 relevant papers—ordered from most relevant first—that examine how prompt tuning with continuous/soft embeddings adapts pretrained language models to downstream tasks with minimal parameter updates:\n\n1. **The Power of Scale for Parameter-Efficient Prompt Tuning** (arXiv: `2104.08691`)\n   - *Summary:* Introduces and evaluates **prompt tuning**, which learns continuous \"soft prompts\" via backpropagation while keeping the entire pretrained language model frozen. Through scaling ablations on T5, it shows that soft prompt tuning closes the performance gap with full fine-tuning on downstream tasks (SuperGLUE) as model size reaches billions of parameters, while also improving domain-transfer robustness.\n\n2. **P-Tuning v2: Prompt Tuning Can Be Comparable to Fine-tuning Universally Across Scales and Tasks** (arXiv: `2110.07602`)\n   - *Summary:* Empirically examines where standard soft prompt tuning falls short (such as smaller pretrained models and hard sequence-labeling tasks) and demonstrates that deep continuous prompt tuning across layers matches full fine-tuning universally across model scales and downstream NLU benchmarks while tuning only 0.1%–3% of parameters.\n\n3. **Prefix-Tuning: Optimizing Continuous Prompts for Generation** (arXiv: `2101.00190`)\n   - *Summary:* Proposes optimizing small, task-specific continuous prompt vectors (\"virtual tokens\") prepended to transformer activations while keeping pretrained language model weights frozen. Evaluates GPT-2 and BART on downstream generation tasks, matching full fine-tuning performance while training ~0.1% of the parameters and improving low-data and out-of-domain generalization.\n\n4. **GPT Understands, Too** (arXiv: `2103.10385`)\n   - *Summary:* Introduces **P-tuning**, which replaces discrete text prompts with trainable continuous prompt embeddings to adapt pretrained language models (GPT and BERT) to downstream NLU tasks, achieving strong performance in both few-shot and supervised SuperGLUE evaluations.\n\n5. **Learning How to Ask: Querying LMs with Mixtures of Soft Prompts** (arXiv: `2104.06599`)\n   - *Summary:* Investigates optimizing continuous \"soft word\" embeddings (and mixtures of soft prompts) via gradient descent to elicit task-relevant knowledge from frozen pretrained language models, demonstrating substantial gains over discrete prompting with minimal training cost."
+        ],
+        "toolCalls": 17,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 327956,
+        "inputTokens": 76942,
+        "outputTokens": 12410,
+        "runId": "g2o_mxsws5zg_7e8208",
+        "recordedAt": "2026-12-18T11:37:50.497Z"
+      },
+      "litsearch-218": {
+        "goalId": "litsearch-218",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"structure-grounded pretraining for text-to-sql\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are 5 relevant papers—ordered from most relevant first—that examine applying specialized architectural components to pre-trained language models for text-to-SQL tasks:\n\n1. **Graphix-T5: Mixing Pre-Trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing** (arXiv: `2301.07507`)  \n   Augments the pre-trained T5 encoder by replacing standard encoder layers with mixed semantic-and-structural **GRAPHIX** layers (combining pre-trained Transformer blocks with relational graph neural network blocks) to inject structural inductive bias and improve multi-hop schema reasoning without losing pre-trained semantic representations.\n\n2. **RASAT: Integrating Relational Structures into Pretrained Seq2Seq Model for Text-to-SQL** (arXiv: `2205.06983`)  \n   Addresses the tension between specialized relational model structures and large pre-trained seq2seq models by modifying T5's self-attention mechanism with relation-aware self-attention, enabling the model to encode schema linking, schema structure, and co-reference relations while inheriting pre-trained T5 parameters.\n\n3. **RAT-SQL: Relation-Aware Schema Encoding and Linking for Text-to-SQL Parsers** (arXiv: `1911.04942`)  \n   Combines pre-trained BERT representations with specialized relation-aware self-attention encoder layers and a grammar-based tree decoder to jointly model database schema relations and question-schema alignment.\n\n4. **RESDSQL: Decoupling Schema Linking and Skeleton Parsing for Text-to-SQL** (arXiv: `2302.05965`)  \n   Enhances pre-trained encoder-decoder language models with a specialized ranking-enhanced encoder (using a cross-encoder to filter and rank relevant schema items) and a skeleton-aware decoder that generates an SQL skeleton prior to the full SQL query.\n\n5. **X-SQL: reinforce schema representation with context** (arXiv: `1908.08113`)  \n   Modifies a BERT-style pre-trained language model (MT-DNN) with schema-type embeddings, a global context token (`[CTX]`), a context-reinforcing schema representation layer, and task-specific clause/column ranking heads tailored to text-to-SQL parsing.",
+        "assistantMessages": [
+          "Here are 5 relevant papers—ordered from most relevant first—that examine applying specialized architectural components to pre-trained language models for text-to-SQL tasks:\n\n1. **Graphix-T5: Mixing Pre-Trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing** (arXiv: `2301.07507`)  \n   Augments the pre-trained T5 encoder by replacing standard encoder layers with mixed semantic-and-structural **GRAPHIX** layers (combining pre-trained Transformer blocks with relational graph neural network blocks) to inject structural inductive bias and improve multi-hop schema reasoning without losing pre-trained semantic representations.\n\n2. **RASAT: Integrating Relational Structures into Pretrained Seq2Seq Model for Text-to-SQL** (arXiv: `2205.06983`)  \n   Addresses the tension between specialized relational model structures and large pre-trained seq2seq models by modifying T5's self-attention mechanism with relation-aware self-attention, enabling the model to encode schema linking, schema structure, and co-reference relations while inheriting pre-trained T5 parameters.\n\n3. **RAT-SQL: Relation-Aware Schema Encoding and Linking for Text-to-SQL Parsers** (arXiv: `1911.04942`)  \n   Combines pre-trained BERT representations with specialized relation-aware self-attention encoder layers and a grammar-based tree decoder to jointly model database schema relations and question-schema alignment.\n\n4. **RESDSQL: Decoupling Schema Linking and Skeleton Parsing for Text-to-SQL** (arXiv: `2302.05965`)  \n   Enhances pre-trained encoder-decoder language models with a specialized ranking-enhanced encoder (using a cross-encoder to filter and rank relevant schema items) and a skeleton-aware decoder that generates an SQL skeleton prior to the full SQL query.\n\n5. **X-SQL: reinforce schema representation with context** (arXiv: `1908.08113`)  \n   Modifies a BERT-style pre-trained language model (MT-DNN) with schema-type embeddings, a global context token (`[CTX]`), a context-reinforcing schema representation layer, and task-specific clause/column ranking heads tailored to text-to-SQL parsing."
+        ],
+        "toolCalls": 11,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 194344,
+        "inputTokens": 158935,
+        "outputTokens": 11087,
+        "runId": "g2o_mxsws5zg_7e8208",
+        "recordedAt": "2026-12-18T11:37:50.497Z"
       }
     },
     "pubmedqa-pubmed": {},
@@ -2583,6 +2629,20 @@
       "status": "done",
       "wallMs": 240560,
       "peakRssMb": 342,
+      "goals": 2,
+      "passed": 0,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T11:37:50.497Z",
+      "phase": "sweep",
+      "suiteId": "litsearch-huggingface",
+      "runId": "g2o_mxsws5zg_7e8208",
+      "status": "done",
+      "wallMs": 328533,
+      "peakRssMb": 349,
       "goals": 2,
       "passed": 0,
       "leftovers": [],
