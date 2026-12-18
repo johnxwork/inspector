@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-12-18T07:18:57.163Z",
-  "updatedAt": "2026-12-18T12:10:23.410Z",
+  "updatedAt": "2026-12-18T12:15:28.253Z",
   "status": "running",
   "pauseReason": null,
   "maxPeakRssMb": 349,
@@ -750,6 +750,90 @@
         "outputTokens": 4816,
         "runId": "g2o_mxsy0rpy_e13bd2",
         "recordedAt": "2026-12-18T12:10:23.410Z"
+      },
+      "wb-crm-035": {
+        "goalId": "wb-crm-035",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Reese Thomas (`ctm_01m9rpr6nsx10zddna4d4brm20`, `workbench_id`: `00000020`) has been reassigned to Akira in the CRM:\n\n- **`owner`**: `lena` → `akira`\n- **`owner_email`**: `lena.schmidt@atlas.com` → `akira.sato@atlas.com`\n\nAll other CRM metadata fields remain unchanged.",
+        "assistantMessages": [
+          "Reese Thomas (`ctm_01m9rpr6nsx10zddna4d4brm20`, `workbench_id`: `00000020`) has been reassigned to Akira in the CRM:\n\n- **`owner`**: `lena` → `akira`\n- **`owner_email`**: `lena.schmidt@atlas.com` → `akira.sato@atlas.com`\n\nAll other CRM metadata fields remain unchanged."
+        ],
+        "toolCalls": 4,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 70278,
+        "inputTokens": 69678,
+        "outputTokens": 3525,
+        "runId": "g2o_mxsy52e5_389739",
+        "recordedAt": "2026-12-18T12:12:51.834Z"
+      },
+      "wb-crm-036": {
+        "goalId": "wb-crm-036",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Reese Jones (`ctm_01m9rpr30emy5jza84zaa3cqwy`, Workbench ID `00000051`) has been reassigned from Sofia to Lena in the CRM:\n\n- **`owner`**: `sofia` → `lena`\n- **`owner_email`**: `sofia.santos@atlas.com` → `lena.schmidt@atlas.com`\n\nAll other CRM metadata fields (`crm_status`, `product_interest`, `last_contact_date`, `follow_up_by`, `notes`, `crm_email`, and `phone`) were preserved unchanged.",
+        "assistantMessages": [
+          "Reese Jones (`ctm_01m9rpr30emy5jza84zaa3cqwy`, Workbench ID `00000051`) has been reassigned from Sofia to Lena in the CRM:\n\n- **`owner`**: `sofia` → `lena`\n- **`owner_email`**: `sofia.santos@atlas.com` → `lena.schmidt@atlas.com`\n\nAll other CRM metadata fields (`crm_status`, `product_interest`, `last_contact_date`, `follow_up_by`, `notes`, `crm_email`, and `phone`) were preserved unchanged."
+        ],
+        "toolCalls": 4,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 75104,
+        "inputTokens": 67737,
+        "outputTokens": 3484,
+        "runId": "g2o_mxsy52e5_389739",
+        "recordedAt": "2026-12-18T12:12:51.834Z"
+      },
+      "wb-crm-037": {
+        "goalId": "wb-crm-037",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Parker Martin (`ctm_01m9rpqvh1dt465mffd9p0e305`, `workbench_id`: `00000159`) has been reassigned in the CRM from Sofia (`sofia.santos@atlas.com`) to Lena:\n\n- **`owner`**: `lena`\n- **`owner_email`**: `lena.schmidt@atlas.com`\n\nAll other CRM metadata fields (`crm_status`, `product_interest`, `last_contact_date`, `follow_up_by`, `notes`, `crm_email`, `phone`, and `workbench_id`) were preserved unchanged.",
+        "assistantMessages": [
+          "Parker Martin (`ctm_01m9rpqvh1dt465mffd9p0e305`, `workbench_id`: `00000159`) has been reassigned in the CRM from Sofia (`sofia.santos@atlas.com`) to Lena:\n\n- **`owner`**: `lena`\n- **`owner_email`**: `lena.schmidt@atlas.com`\n\nAll other CRM metadata fields (`crm_status`, `product_interest`, `last_contact_date`, `follow_up_by`, `notes`, `crm_email`, `phone`, and `workbench_id`) were preserved unchanged."
+        ],
+        "toolCalls": 4,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 66047,
+        "inputTokens": 46266,
+        "outputTokens": 3171,
+        "runId": "g2o_mxsy88ww_9d3806",
+        "recordedAt": "2026-12-18T12:15:28.253Z"
+      },
+      "wb-crm-038": {
+        "goalId": "wb-crm-038",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Avery Martinez (`ctm_01m9rprmjhygtqtamm3vmpx30w`, workbench ID `00000160`) has been reassigned to Nadia in the CRM:\n\n- **Owner:** `akira` → `nadia`\n- **Owner Email:** `akira.sato@atlas.com` → `nadia.moreau@atlas.com`\n\nAll other CRM metadata fields remain unchanged.",
+        "assistantMessages": [
+          "Avery Martinez (`ctm_01m9rprmjhygtqtamm3vmpx30w`, workbench ID `00000160`) has been reassigned to Nadia in the CRM:\n\n- **Owner:** `akira` → `nadia`\n- **Owner Email:** `akira.sato@atlas.com` → `nadia.moreau@atlas.com`\n\nAll other CRM metadata fields remain unchanged."
+        ],
+        "toolCalls": 4,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 86346,
+        "inputTokens": 72926,
+        "outputTokens": 3430,
+        "runId": "g2o_mxsy88ww_9d3806",
+        "recordedAt": "2026-12-18T12:15:28.253Z"
       }
     }
   },
@@ -1125,6 +1209,34 @@
       "runId": "g2o_mxsy0rpy_e13bd2",
       "status": "done",
       "wallMs": 200410,
+      "peakRssMb": 333,
+      "goals": 2,
+      "passed": 2,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T12:12:51.834Z",
+      "phase": "sweep",
+      "suiteId": "workbench-finance-paddle",
+      "runId": "g2o_mxsy52e5_389739",
+      "status": "done",
+      "wallMs": 148378,
+      "peakRssMb": 334,
+      "goals": 2,
+      "passed": 2,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T12:15:28.253Z",
+      "phase": "sweep",
+      "suiteId": "workbench-finance-paddle",
+      "runId": "g2o_mxsy88ww_9d3806",
+      "status": "done",
+      "wallMs": 156379,
       "peakRssMb": 333,
       "goals": 2,
       "passed": 2,
