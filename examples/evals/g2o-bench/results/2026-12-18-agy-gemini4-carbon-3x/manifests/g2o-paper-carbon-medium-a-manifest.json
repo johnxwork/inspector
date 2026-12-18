@@ -1,9 +1,9 @@
 {
   "startedAt": "2026-12-17T06:19:57.748Z",
-  "updatedAt": "2026-12-18T11:53:16.480Z",
+  "updatedAt": "2026-12-18T12:03:41.535Z",
   "status": "running",
   "pauseReason": null,
-  "maxPeakRssMb": 398,
+  "maxPeakRssMb": 400,
   "lastWatchdog": {
     "at": "2026-12-17T19:58:33.455Z",
     "diskAvailMb": 4448,
@@ -1957,6 +1957,90 @@
         "outputTokens": 14975,
         "runId": "g2o_mxsx6lv3_15ee71",
         "recordedAt": "2026-12-18T11:53:16.480Z"
+      },
+      "wb-pm-025": {
+        "goalId": "wb-pm-025",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "I have moved Leila's three overdue tasks (due before `2023-11-30`) from **Backlog** to **In Progress**:\n\n- **WB-153**: Add animation to carousel *(Due: 2023-11-27)*\n- **WB-155**: Fix alignment issue in profile page *(Due: 2023-11-27)*\n- **WB-194**: Fix alignment issue in dashboard *(Due: 2023-11-29)*",
+        "assistantMessages": [
+          "I have moved Leila's three overdue tasks (due before `2023-11-30`) from **Backlog** to **In Progress**:\n\n- **WB-153**: Add animation to carousel *(Due: 2023-11-27)*\n- **WB-155**: Fix alignment issue in profile page *(Due: 2023-11-27)*\n- **WB-194**: Fix alignment issue in dashboard *(Due: 2023-11-29)*"
+        ],
+        "toolCalls": 8,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 102760,
+        "inputTokens": 55553,
+        "outputTokens": 4061,
+        "runId": "g2o_mxsxj206_b72b44",
+        "recordedAt": "2026-12-18T11:57:56.987Z"
+      },
+      "wb-pm-026": {
+        "goalId": "wb-pm-026",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "I have moved all of Santiago's overdue tasks (due before `2023-11-30`) from **Backlog** to **In Progress**:\n\n- **WB-183** — *Fix alignment issue in homepage* (Due: `2023-11-29`, Board: Front end)\n- **WB-198** — *Design UI for settings page* (Due: `2023-11-28`, Board: Front end)",
+        "assistantMessages": [
+          "I have moved all of Santiago's overdue tasks (due before `2023-11-30`) from **Backlog** to **In Progress**:\n\n- **WB-183** — *Fix alignment issue in homepage* (Due: `2023-11-29`, Board: Front end)\n- **WB-198** — *Design UI for settings page* (Due: `2023-11-28`, Board: Front end)"
+        ],
+        "toolCalls": 8,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 115689,
+        "inputTokens": 60868,
+        "outputTokens": 4621,
+        "runId": "g2o_mxsxj206_b72b44",
+        "recordedAt": "2026-12-18T11:57:56.987Z"
+      },
+      "wb-pm-028": {
+        "goalId": "wb-pm-028",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Fatima actually has **no overdue tasks** in the **Backlog** (with today being Thursday, **2023-11-30**), so no tasks were moved:\n\n* **Past due dates (already completed):** All three of Fatima's tasks with due dates before `2023-11-30` are already **Done**:\n  * **WB-97** — *Optimize database query for search functionality* (due `2023-11-27`)\n  * **WB-89** — *Optimize database query for report generation* (due `2023-11-28`)\n  * **WB-56** — *Add authentication for email notification* (due `2023-11-28`)\n* **Due today (still in Backlog):**\n  * **WB-70** — *Fix bug in payment processing module* (due `2023-11-30`)\n* **Upcoming Backlog tasks:** Her remaining 12 tasks in **Backlog** (`WB-7`, `WB-8`, `WB-9`, `WB-14`, `WB-34`, `WB-44`, `WB-45`, `WB-52`, `WB-53`, `WB-58`, `WB-75`, `WB-99`) have due dates between `2023-12-02` and `2023-12-13`.\n\nLet me know if you would like me to move **WB-70** (due today) to **In Progress**.",
+        "assistantMessages": [
+          "Fatima actually has **no overdue tasks** in the **Backlog** (with today being Thursday, **2023-11-30**), so no tasks were moved:\n\n* **Past due dates (already completed):** All three of Fatima's tasks with due dates before `2023-11-30` are already **Done**:\n  * **WB-97** — *Optimize database query for search functionality* (due `2023-11-27`)\n  * **WB-89** — *Optimize database query for report generation* (due `2023-11-28`)\n  * **WB-56** — *Add authentication for email notification* (due `2023-11-28`)\n* **Due today (still in Backlog):**\n  * **WB-70** — *Fix bug in payment processing module* (due `2023-11-30`)\n* **Upcoming Backlog tasks:** Her remaining 12 tasks in **Backlog** (`WB-7`, `WB-8`, `WB-9`, `WB-14`, `WB-34`, `WB-44`, `WB-45`, `WB-52`, `WB-53`, `WB-58`, `WB-75`, `WB-99`) have due dates between `2023-12-02` and `2023-12-13`.\n\nLet me know if you would like me to move **WB-70** (due today) to **In Progress**."
+        ],
+        "toolCalls": 17,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 208725,
+        "inputTokens": 96461,
+        "outputTokens": 18870,
+        "runId": "g2o_mxsxp2fy_daaa59",
+        "recordedAt": "2026-12-18T12:03:41.535Z"
+      },
+      "wb-pm-040": {
+        "goalId": "wb-pm-040",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "All of Nia's tasks (`owner:nia`) that were in **In Review** have been moved to **Done** (Completed):\n\n- **WB-124**: Add animation to dropdown menu (`In Review` → `Done`)\n- **WB-130**: Integrate Google Maps API with frontend (`In Review` → `Done`)\n- **WB-195**: Integrate Stripe payment API with frontend (`In Review` → `Done`)\n- **WB-201**: Fix alignment issue in dashboard (`In Review` → `Done`)",
+        "assistantMessages": [
+          "All of Nia's tasks (`owner:nia`) that were in **In Review** have been moved to **Done** (Completed):\n\n- **WB-124**: Add animation to dropdown menu (`In Review` → `Done`)\n- **WB-130**: Integrate Google Maps API with frontend (`In Review` → `Done`)\n- **WB-195**: Integrate Stripe payment API with frontend (`In Review` → `Done`)\n- **WB-201**: Fix alignment issue in dashboard (`In Review` → `Done`)"
+        ],
+        "toolCalls": 13,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 79127,
+        "inputTokens": 54599,
+        "outputTokens": 3678,
+        "runId": "g2o_mxsxp2fy_daaa59",
+        "recordedAt": "2026-12-18T12:03:41.535Z"
       }
     },
     "workbench-github": {},
@@ -2394,6 +2478,34 @@
       "status": "done",
       "wallMs": 580751,
       "peakRssMb": 398,
+      "goals": 2,
+      "passed": 2,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T11:57:56.987Z",
+      "phase": "sweep",
+      "suiteId": "workbench-jira",
+      "runId": "g2o_mxsxj206_b72b44",
+      "status": "done",
+      "wallMs": 280468,
+      "peakRssMb": 398,
+      "goals": 2,
+      "passed": 2,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T12:03:41.535Z",
+      "phase": "sweep",
+      "suiteId": "workbench-jira",
+      "runId": "g2o_mxsxp2fy_daaa59",
+      "status": "done",
+      "wallMs": 344512,
+      "peakRssMb": 400,
       "goals": 2,
       "passed": 2,
       "leftovers": [],

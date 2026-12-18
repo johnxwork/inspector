@@ -1,9 +1,9 @@
 {
   "startedAt": "2026-12-17T06:19:57.753Z",
-  "updatedAt": "2026-12-18T11:56:22.554Z",
+  "updatedAt": "2026-12-18T12:05:37.594Z",
   "status": "running",
   "pauseReason": "Free disk 2083 MiB < 2500 MiB floor",
-  "maxPeakRssMb": 358,
+  "maxPeakRssMb": 360,
   "lastWatchdog": {
     "at": "2026-12-17T06:19:58.846Z",
     "diskAvailMb": 2083,
@@ -2277,6 +2277,96 @@
         "outputTokens": 7755,
         "runId": "g2o_mxsxgn87_a9d565",
         "recordedAt": "2026-12-18T11:56:22.554Z"
+      },
+      "litsearch-363": {
+        "goalId": "litsearch-363",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"mad-tsc: a multilingual aligned news dataset for target-dependent sentiment classification\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Yes—while native aspect-based sentiment analysis (ABSA) datasets in French have traditionally focused on customer reviews, **MAD-TSC** specifically provides human-validated target-dependent (entity/aspect-level) sentiment annotations on **French news** articles, and multilingual/French ABSA datasets and news target-sentiment corpora can also be used directly or via cross-domain/cross-lingual transfer.\n\nHere are the 5 most relevant papers, ordered from most to least relevant:\n\n1. **MAD-TSC: A Multilingual Aligned News Dataset for Target-dependent Sentiment Classification** *(ACL 2023; no arXiv ID)*\n   - Introduces a parallel, human-annotated multilingual news dataset across 8 languages—including **French**—for target-dependent (aspect/entity-level) sentiment classification in news articles.\n\n2. **M-ABSA: A Multilingual Dataset for Aspect-Based Sentiment Analysis** *(arXiv: `2502.11824`)*\n   - Introduces a large-scale multilingual parallel ABSA dataset covering 21 languages (including **French**) across 7 domains with aspect term, aspect category, and sentiment polarity annotations, supporting cross-domain transfer for French ABSA.\n\n3. **SemEval-2016 Task 5: Aspect Based Sentiment Analysis** *(SemEval 2016; no arXiv ID)*\n   - Introduces one of the main native **French** aspect-based sentiment classification benchmark datasets (annotated for opinion targets, aspect categories, and sentiment polarities), commonly used to train French ABSA models.\n\n4. **NewsMTSC: A Dataset for (Multi-)Target-dependent Sentiment Classification in Political News Articles** *(EACL 2021; no arXiv ID)*\n   - Introduces a major benchmark dataset (>11,000 labeled instances; available on Hugging Face as `fhamborg/news_sentiment_newsmtsc`) for target-dependent sentiment classification in political **news** articles, which also serves as a source corpus for multilingual news adaptations such as MAD-TSC.\n\n5. **A Review of Datasets for Aspect-based Sentiment Analysis** *(also titled **Survey of Aspect-based Sentiment Analysis Datasets**; arXiv: `2204.05232`)*\n   - Surveys 98 publicly available ABSA datasets across 25+ domains and 22 languages, cataloging available French ABSA corpora and news-domain target/aspect sentiment datasets.",
+        "assistantMessages": [
+          "Yes—while native aspect-based sentiment analysis (ABSA) datasets in French have traditionally focused on customer reviews, **MAD-TSC** specifically provides human-validated target-dependent (entity/aspect-level) sentiment annotations on **French news** articles, and multilingual/French ABSA datasets and news target-sentiment corpora can also be used directly or via cross-domain/cross-lingual transfer.\n\nHere are the 5 most relevant papers, ordered from most to least relevant:\n\n1. **MAD-TSC: A Multilingual Aligned News Dataset for Target-dependent Sentiment Classification** *(ACL 2023; no arXiv ID)*\n   - Introduces a parallel, human-annotated multilingual news dataset across 8 languages—including **French**—for target-dependent (aspect/entity-level) sentiment classification in news articles.\n\n2. **M-ABSA: A Multilingual Dataset for Aspect-Based Sentiment Analysis** *(arXiv: `2502.11824`)*\n   - Introduces a large-scale multilingual parallel ABSA dataset covering 21 languages (including **French**) across 7 domains with aspect term, aspect category, and sentiment polarity annotations, supporting cross-domain transfer for French ABSA.\n\n3. **SemEval-2016 Task 5: Aspect Based Sentiment Analysis** *(SemEval 2016; no arXiv ID)*\n   - Introduces one of the main native **French** aspect-based sentiment classification benchmark datasets (annotated for opinion targets, aspect categories, and sentiment polarities), commonly used to train French ABSA models.\n\n4. **NewsMTSC: A Dataset for (Multi-)Target-dependent Sentiment Classification in Political News Articles** *(EACL 2021; no arXiv ID)*\n   - Introduces a major benchmark dataset (>11,000 labeled instances; available on Hugging Face as `fhamborg/news_sentiment_newsmtsc`) for target-dependent sentiment classification in political **news** articles, which also serves as a source corpus for multilingual news adaptations such as MAD-TSC.\n\n5. **A Review of Datasets for Aspect-based Sentiment Analysis** *(also titled **Survey of Aspect-based Sentiment Analysis Datasets**; arXiv: `2204.05232`)*\n   - Surveys 98 publicly available ABSA datasets across 25+ domains and 22 languages, cataloging available French ABSA corpora and news-domain target/aspect sentiment datasets."
+        ],
+        "toolCalls": 20,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 166827,
+        "inputTokens": 130969,
+        "outputTokens": 9880,
+        "runId": "g2o_mxsxn1l0_2a98f8",
+        "recordedAt": "2026-12-18T11:59:12.966Z"
+      },
+      "litsearch-365": {
+        "goalId": "litsearch-365",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Yes — the primary dataset matching this description is **MPCHAT**, along with several closely related multimodal persona- and memory-grounded dialogue datasets. Here are the top 5 most relevant papers, ordered from most to least relevant:\n\n1. **MPCHAT: Towards Multimodal Persona-Grounded Conversation** (`arXiv:2305.17388`)\n   - **Direct match:** Introduces **MPCHAT** (*Multimodal Persona Chat*), a multimodal persona-grounded dialogue dataset sourced from Reddit in which each speaker's persona consists of a set of **image–sentence pairs representing their episodic memories**, and speaker utterances/responses are explicitly grounded in those multimodal persona elements.\n\n2. **MTPChat: A Multimodal Time-Aware Persona Dataset for Conversational Agents** (`arXiv:2502.05887`)\n   - **Time-aware extension of MPCHAT:** Builds directly on MPCHAT's episodic-memory image–text persona pairs and persona-grounded dialogues by adding temporal annotations and time-sensitive dialogue tasks (*Temporal Next Response Prediction* and *Temporal Grounding Memory Prediction*) to model how grounding memories and responses evolve over time.\n\n3. **Stark: Social Long-Term Multi-Modal Conversation with Persona Commonsense Knowledge** (`arXiv:2407.03958`)\n   - Introduces **STARK**, a large-scale multi-session multimodal dialogue dataset in which utterances and personalized image-sharing behaviors are grounded in multimodal social personas, personal narratives, pre-stored personal images, and temporal event sequences capturing episodic experiences.\n\n4. **Evaluating Very Long-Term Conversational Memory of LLM Agents** (`arXiv:2402.17753`)\n   - Introduces **LoCoMo**, a long-term multimodal conversation dataset where speakers' multi-session dialogues—including image-sharing and image-reaction turns—are grounded in speaker personas and temporal event graphs representing personal life events over time.\n\n5. **PersonaVLM: Long-Term Personalized Multimodal LLMs** (`arXiv:2604.13074`)\n   - Introduces **Persona-MME** (alongside the PersonaVLM framework), a multi-turn personalized multimodal conversation benchmark in which responses are aligned with a user's persona and grounded in chronological image–text memories accumulated across interactions.",
+        "assistantMessages": [
+          "Yes — the primary dataset matching this description is **MPCHAT**, along with several closely related multimodal persona- and memory-grounded dialogue datasets. Here are the top 5 most relevant papers, ordered from most to least relevant:\n\n1. **MPCHAT: Towards Multimodal Persona-Grounded Conversation** (`arXiv:2305.17388`)\n   - **Direct match:** Introduces **MPCHAT** (*Multimodal Persona Chat*), a multimodal persona-grounded dialogue dataset sourced from Reddit in which each speaker's persona consists of a set of **image–sentence pairs representing their episodic memories**, and speaker utterances/responses are explicitly grounded in those multimodal persona elements.\n\n2. **MTPChat: A Multimodal Time-Aware Persona Dataset for Conversational Agents** (`arXiv:2502.05887`)\n   - **Time-aware extension of MPCHAT:** Builds directly on MPCHAT's episodic-memory image–text persona pairs and persona-grounded dialogues by adding temporal annotations and time-sensitive dialogue tasks (*Temporal Next Response Prediction* and *Temporal Grounding Memory Prediction*) to model how grounding memories and responses evolve over time.\n\n3. **Stark: Social Long-Term Multi-Modal Conversation with Persona Commonsense Knowledge** (`arXiv:2407.03958`)\n   - Introduces **STARK**, a large-scale multi-session multimodal dialogue dataset in which utterances and personalized image-sharing behaviors are grounded in multimodal social personas, personal narratives, pre-stored personal images, and temporal event sequences capturing episodic experiences.\n\n4. **Evaluating Very Long-Term Conversational Memory of LLM Agents** (`arXiv:2402.17753`)\n   - Introduces **LoCoMo**, a long-term multimodal conversation dataset where speakers' multi-session dialogues—including image-sharing and image-reaction turns—are grounded in speaker personas and temporal event graphs representing personal life events over time.\n\n5. **PersonaVLM: Long-Term Personalized Multimodal LLMs** (`arXiv:2604.13074`)\n   - Introduces **Persona-MME** (alongside the PersonaVLM framework), a multi-turn personalized multimodal conversation benchmark in which responses are aligned with a user's persona and grounded in chronological image–text memories accumulated across interactions."
+        ],
+        "toolCalls": 10,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 141217,
+        "inputTokens": 95162,
+        "outputTokens": 6683,
+        "runId": "g2o_mxsxn1l0_2a98f8",
+        "recordedAt": "2026-12-18T11:59:12.966Z"
+      },
+      "litsearch-372": {
+        "goalId": "litsearch-372",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"a systematic study of knowledge distillation for natural language generation with pseudo-target training\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Yes—several papers directly link **exposure bias** (the train–inference mismatch between teacher-forced prefixes during training and self-generated prefixes during inference) to **knowledge distillation**, showing that conventional off-policy/sequence-level distillation suffers from exposure bias and proposing on-policy or student-adapted distillation methods to mitigate it.\n\nHere are 5 of the most relevant papers, ordered most relevant first:\n\n1. **Knowledge Distillation of Large Language Models** (arXiv: `2306.08543`)\n   - *Relevance:* Introduces **MiniLLM**, showing that standard forward-KL and teacher-forced sequence-level distillation suffer from mode overestimation and compounding **exposure bias** during free-run generation. It replaces forward KL with reverse KL optimized via on-policy sampling and explicitly measures excess accumulated error from exposure bias, showing it stops compounding over long generations.\n\n2. **On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes** (arXiv: `2306.13649`)\n   - *Relevance:* Connects autoregressive knowledge distillation to interactive imitation learning, arguing that supervised and sequence-level KD suffer from **exposure bias** (output distribution mismatch between static training sequences and student rollouts at inference). Proposes **Generalized Knowledge Distillation (GKD)**, which distills teacher token-level feedback directly onto the student's self-generated sequences.\n\n3. **A Survey of On-Policy Distillation for Large Language Models** (arXiv: `2604.00626`)\n   - *Relevance:* Formalizes **exposure bias** ($O(\\epsilon T^2)$ compounding error under off-policy teacher-forced distillation vs. $O(\\epsilon T)$ under DAgger-style on-policy rollouts) as the foundational theoretical bottleneck motivating on-policy distillation in LLMs, unifying methods such as GKD, MiniLLM, and DistiLLM under an $f$-divergence framework.\n\n4. **DistiLLM: Towards Streamlined Distillation for Large Language Models** (arXiv: `2402.03898`)\n   - *Relevance:* Identifies **exposure bias** from fixed-dataset distillation alongside asymmetric KL divergence pathologies as the two primary failure modes of autoregressive LLM distillation, addressing them with a skew KL loss and an adaptive off-policy strategy for student-generated outputs.\n\n5. **PromptKD: Distilling Student-Friendly Knowledge for Generative Language Models via Prompt Tuning** (arXiv: `2402.12842`)\n   - *Relevance:* Links the teacher–student capacity mismatch in generative language model distillation to **exposure bias**, demonstrating that adapting the teacher via lightweight student-guided prompt tuning transfers student-friendly distributions that consistently reduce exposure bias throughout training.",
+        "assistantMessages": [
+          "Yes—several papers directly link **exposure bias** (the train–inference mismatch between teacher-forced prefixes during training and self-generated prefixes during inference) to **knowledge distillation**, showing that conventional off-policy/sequence-level distillation suffers from exposure bias and proposing on-policy or student-adapted distillation methods to mitigate it.\n\nHere are 5 of the most relevant papers, ordered most relevant first:\n\n1. **Knowledge Distillation of Large Language Models** (arXiv: `2306.08543`)\n   - *Relevance:* Introduces **MiniLLM**, showing that standard forward-KL and teacher-forced sequence-level distillation suffer from mode overestimation and compounding **exposure bias** during free-run generation. It replaces forward KL with reverse KL optimized via on-policy sampling and explicitly measures excess accumulated error from exposure bias, showing it stops compounding over long generations.\n\n2. **On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes** (arXiv: `2306.13649`)\n   - *Relevance:* Connects autoregressive knowledge distillation to interactive imitation learning, arguing that supervised and sequence-level KD suffer from **exposure bias** (output distribution mismatch between static training sequences and student rollouts at inference). Proposes **Generalized Knowledge Distillation (GKD)**, which distills teacher token-level feedback directly onto the student's self-generated sequences.\n\n3. **A Survey of On-Policy Distillation for Large Language Models** (arXiv: `2604.00626`)\n   - *Relevance:* Formalizes **exposure bias** ($O(\\epsilon T^2)$ compounding error under off-policy teacher-forced distillation vs. $O(\\epsilon T)$ under DAgger-style on-policy rollouts) as the foundational theoretical bottleneck motivating on-policy distillation in LLMs, unifying methods such as GKD, MiniLLM, and DistiLLM under an $f$-divergence framework.\n\n4. **DistiLLM: Towards Streamlined Distillation for Large Language Models** (arXiv: `2402.03898`)\n   - *Relevance:* Identifies **exposure bias** from fixed-dataset distillation alongside asymmetric KL divergence pathologies as the two primary failure modes of autoregressive LLM distillation, addressing them with a skew KL loss and an adaptive off-policy strategy for student-generated outputs.\n\n5. **PromptKD: Distilling Student-Friendly Knowledge for Generative Language Models via Prompt Tuning** (arXiv: `2402.12842`)\n   - *Relevance:* Links the teacher–student capacity mismatch in generative language model distillation to **exposure bias**, demonstrating that adapting the teacher via lightweight student-guided prompt tuning transfers student-friendly distributions that consistently reduce exposure bias throughout training."
+        ],
+        "toolCalls": 19,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 384067,
+        "inputTokens": 245495,
+        "outputTokens": 16685,
+        "runId": "g2o_mxsxqp2k_0ad08b",
+        "recordedAt": "2026-12-18T12:05:37.594Z"
+      },
+      "litsearch-393": {
+        "goalId": "litsearch-393",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"crosssum: beyond english-centric cross-lingual summarization for 1,500+ language pairs\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Yes—several papers automatically construct cross-lingual text summarization datasets across a large collection of languages. Here are the 5 most relevant papers (most relevant first):\n\n1. **CrossSum: Beyond English-Centric Cross-Lingual Abstractive Text Summarization for 1500+ Language Pairs** *(also published as \"CrossSum: Beyond English-Centric Cross-Lingual Summarization for 1,500+ Language Pairs\")* — **arXiv:2112.08804**\n   - Automatically builds a cross-lingual summarization dataset of ~1.68M article–summary pairs spanning **45 languages** (**1,500+ language pairs**) by aligning parallel BBC News articles from XL-Sum via LaBSE cross-lingual retrieval and a graph-based induced-pair algorithm.\n\n2. **WikiLingua: A New Benchmark Dataset for Cross-Lingual Abstractive Summarization** — **arXiv:2010.03093**\n   - Automatically extracts and aligns article–summary pairs across **18 languages** from WikiHow by matching the shared step-by-step images and links across different language editions.\n\n3. **EUR-Lex-Sum: A Multi- and Cross-lingual Dataset for Long-form Summarization in the Legal Domain** — **arXiv:2210.13448**\n   - Automatically harvests and cross-lingually aligns legal acts and their summaries from the EU's EUR-Lex platform across **24 official European languages** (including a 24-way parallel subset).\n\n4. **WikiMulti: a Corpus for Cross-Lingual Summarization** — **arXiv:2204.11104**\n   - Automatically constructs a cross-lingual summarization corpus across **15 languages** from language-linked Wikipedia \"Good Articles,\" pairing an article's body in one language with the lead-paragraph summary in another.\n\n5. **PMIndiaSum: Multilingual and Cross-lingual Headline Summarization for Languages in India** — **arXiv:2305.08828**\n   - Automatically crawls, filters, and aligns parallel news articles and headlines across **14 languages** (**196 language pairs**, ~620k cross-lingual pairs) from multilingual government news releases.",
+        "assistantMessages": [
+          "Yes—several papers automatically construct cross-lingual text summarization datasets across a large collection of languages. Here are the 5 most relevant papers (most relevant first):\n\n1. **CrossSum: Beyond English-Centric Cross-Lingual Abstractive Text Summarization for 1500+ Language Pairs** *(also published as \"CrossSum: Beyond English-Centric Cross-Lingual Summarization for 1,500+ Language Pairs\")* — **arXiv:2112.08804**\n   - Automatically builds a cross-lingual summarization dataset of ~1.68M article–summary pairs spanning **45 languages** (**1,500+ language pairs**) by aligning parallel BBC News articles from XL-Sum via LaBSE cross-lingual retrieval and a graph-based induced-pair algorithm.\n\n2. **WikiLingua: A New Benchmark Dataset for Cross-Lingual Abstractive Summarization** — **arXiv:2010.03093**\n   - Automatically extracts and aligns article–summary pairs across **18 languages** from WikiHow by matching the shared step-by-step images and links across different language editions.\n\n3. **EUR-Lex-Sum: A Multi- and Cross-lingual Dataset for Long-form Summarization in the Legal Domain** — **arXiv:2210.13448**\n   - Automatically harvests and cross-lingually aligns legal acts and their summaries from the EU's EUR-Lex platform across **24 official European languages** (including a 24-way parallel subset).\n\n4. **WikiMulti: a Corpus for Cross-Lingual Summarization** — **arXiv:2204.11104**\n   - Automatically constructs a cross-lingual summarization corpus across **15 languages** from language-linked Wikipedia \"Good Articles,\" pairing an article's body in one language with the lead-paragraph summary in another.\n\n5. **PMIndiaSum: Multilingual and Cross-lingual Headline Summarization for Languages in India** — **arXiv:2305.08828**\n   - Automatically crawls, filters, and aligns parallel news articles and headlines across **14 languages** (**196 language pairs**, ~620k cross-lingual pairs) from multilingual government news releases."
+        ],
+        "toolCalls": 18,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 193496,
+        "inputTokens": 176196,
+        "outputTokens": 10115,
+        "runId": "g2o_mxsxqp2k_0ad08b",
+        "recordedAt": "2026-12-18T12:05:37.594Z"
       }
     },
     "pubmedqa-pubmed": {},
@@ -2883,6 +2973,34 @@
       "status": "done",
       "wallMs": 298498,
       "peakRssMb": 358,
+      "goals": 2,
+      "passed": 0,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T11:59:12.966Z",
+      "phase": "sweep",
+      "suiteId": "litsearch-huggingface",
+      "runId": "g2o_mxsxn1l0_2a98f8",
+      "status": "done",
+      "wallMs": 170370,
+      "peakRssMb": 359,
+      "goals": 2,
+      "passed": 1,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T12:05:37.594Z",
+      "phase": "sweep",
+      "suiteId": "litsearch-huggingface",
+      "runId": "g2o_mxsxqp2k_0ad08b",
+      "status": "done",
+      "wallMs": 384590,
+      "peakRssMb": 360,
       "goals": 2,
       "passed": 0,
       "leftovers": [],
