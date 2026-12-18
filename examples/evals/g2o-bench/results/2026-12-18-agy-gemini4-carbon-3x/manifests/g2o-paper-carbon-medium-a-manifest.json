@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-12-17T06:19:57.748Z",
-  "updatedAt": "2026-12-18T12:03:41.535Z",
+  "updatedAt": "2026-12-18T12:07:46.043Z",
   "status": "running",
   "pauseReason": null,
   "maxPeakRssMb": 400,
@@ -2041,6 +2041,48 @@
         "outputTokens": 3678,
         "runId": "g2o_mxsxp2fy_daaa59",
         "recordedAt": "2026-12-18T12:03:41.535Z"
+      },
+      "wb-pm-043": {
+        "goalId": "wb-pm-043",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "I have reassigned Yuki's **In Progress** task to Carlos:\n\n- **WB-95**: *Add authentication for third-party login* (Back end)\n  - **Label**: `owner:yuki` → `owner:carlos`\n  - **Description**: `WorkBench ID: 00000091 | Assignee: carlos.rodriguez@atlas.com`",
+        "assistantMessages": [
+          "I have reassigned Yuki's **In Progress** task to Carlos:\n\n- **WB-95**: *Add authentication for third-party login* (Back end)\n  - **Label**: `owner:yuki` → `owner:carlos`\n  - **Description**: `WorkBench ID: 00000091 | Assignee: carlos.rodriguez@atlas.com`"
+        ],
+        "toolCalls": 9,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 96697,
+        "inputTokens": 113521,
+        "outputTokens": 3728,
+        "runId": "g2o_mxsxwgbe_aaf4ff",
+        "recordedAt": "2026-12-18T12:07:46.043Z"
+      },
+      "wb-pm-045": {
+        "goalId": "wb-pm-045",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Nia (`owner:nia` / `nia.johnson@atlas.com`) currently has **no tasks in the `In Progress` status** in project **WB**, so no tasks were reassigned to Dmitri.\n\nFor reference, Nia's existing tasks are distributed across the other statuses:\n- **In Review (4):** `WB-124`, `WB-130`, `WB-195`, `WB-201`\n- **Backlog (12):** `WB-106`, `WB-121`, `WB-133`, `WB-140`, `WB-145`, `WB-160`, `WB-166`, `WB-168`, `WB-173`, `WB-178`, `WB-179`, `WB-199`\n- **Done (6):** `WB-107`, `WB-111`, `WB-143`, `WB-154`, `WB-170`, `WB-182`\n\nLet me know if you would like to reassign any of her **In Review** or **Backlog** tasks instead.",
+        "assistantMessages": [
+          "Nia (`owner:nia` / `nia.johnson@atlas.com`) currently has **no tasks in the `In Progress` status** in project **WB**, so no tasks were reassigned to Dmitri.\n\nFor reference, Nia's existing tasks are distributed across the other statuses:\n- **In Review (4):** `WB-124`, `WB-130`, `WB-195`, `WB-201`\n- **Backlog (12):** `WB-106`, `WB-121`, `WB-133`, `WB-140`, `WB-145`, `WB-160`, `WB-166`, `WB-168`, `WB-173`, `WB-178`, `WB-179`, `WB-199`\n- **Done (6):** `WB-107`, `WB-111`, `WB-143`, `WB-154`, `WB-170`, `WB-182`\n\nLet me know if you would like to reassign any of her **In Review** or **Backlog** tasks instead."
+        ],
+        "toolCalls": 9,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 99793,
+        "inputTokens": 52222,
+        "outputTokens": 3805,
+        "runId": "g2o_mxsxwgbe_aaf4ff",
+        "recordedAt": "2026-12-18T12:07:46.043Z"
       }
     },
     "workbench-github": {},
@@ -2506,6 +2548,20 @@
       "status": "done",
       "wallMs": 344512,
       "peakRssMb": 400,
+      "goals": 2,
+      "passed": 2,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T12:07:46.043Z",
+      "phase": "sweep",
+      "suiteId": "workbench-jira",
+      "runId": "g2o_mxsxwgbe_aaf4ff",
+      "status": "done",
+      "wallMs": 244448,
+      "peakRssMb": 399,
       "goals": 2,
       "passed": 2,
       "leftovers": [],

@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-12-18T07:18:57.163Z",
-  "updatedAt": "2026-12-18T11:57:32.131Z",
+  "updatedAt": "2026-12-18T12:10:23.410Z",
   "status": "running",
   "pauseReason": null,
   "maxPeakRssMb": 349,
@@ -666,6 +666,90 @@
         "outputTokens": 10362,
         "runId": "g2o_mxsxgmth_ef235d",
         "recordedAt": "2026-12-18T11:57:32.131Z"
+      },
+      "wb-crm-031": {
+        "goalId": "wb-crm-031",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "I have updated **Dakota Wilson** in the CRM to be assigned to **Raj**:\n\n- **Customer:** Dakota Wilson (`ctm_01m9rpqwqvs2xc9f8n3xhe7fe3`, `workbench_id`: `00000076`)\n- **Owner:** `raj` *(previously `lena`)*\n- **Owner Email:** `raj.patel@atlas.com` *(previously `lena.schmidt@atlas.com`)*\n- **Preserved Fields:** Status (`Lead`), Product Interest (`Software`), CRM Email (`dakota.wilson@pointsystems`), Last Contact Date (`2023-11-27`), Follow Up By (`2023-12-24`), and existing notes remain unchanged.",
+        "assistantMessages": [
+          "I have updated **Dakota Wilson** in the CRM to be assigned to **Raj**:\n\n- **Customer:** Dakota Wilson (`ctm_01m9rpqwqvs2xc9f8n3xhe7fe3`, `workbench_id`: `00000076`)\n- **Owner:** `raj` *(previously `lena`)*\n- **Owner Email:** `raj.patel@atlas.com` *(previously `lena.schmidt@atlas.com`)*\n- **Preserved Fields:** Status (`Lead`), Product Interest (`Software`), CRM Email (`dakota.wilson@pointsystems`), Last Contact Date (`2023-11-27`), Follow Up By (`2023-12-24`), and existing notes remain unchanged."
+        ],
+        "toolCalls": 10,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 452659,
+        "inputTokens": 136896,
+        "outputTokens": 25463,
+        "runId": "g2o_mxsxoj9f_dcdce7",
+        "recordedAt": "2026-12-18T12:07:02.958Z"
+      },
+      "wb-crm-032": {
+        "goalId": "wb-crm-032",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Morgan Robinson (`ctm_01m9rpr0b0x2cmkk3n3jw4sqgj`, `workbench_id`: `00000125`) is assigned to Sofia in the CRM:\n\n- **Customer:** Morgan Robinson (`morgan.robinson@ecoscopeinnovations.example`)\n- **Owner (`custom_data.owner`):** `sofia`\n- **Owner Email (`custom_data.owner_email`):** `sofia.santos@atlas.com`\n- **CRM Status:** `Proposal` (all other CRM metadata fields preserved)",
+        "assistantMessages": [
+          "Morgan Robinson (`ctm_01m9rpr0b0x2cmkk3n3jw4sqgj`, `workbench_id`: `00000125`) is assigned to Sofia in the CRM:\n\n- **Customer:** Morgan Robinson (`morgan.robinson@ecoscopeinnovations.example`)\n- **Owner (`custom_data.owner`):** `sofia`\n- **Owner Email (`custom_data.owner_email`):** `sofia.santos@atlas.com`\n- **CRM Status:** `Proposal` (all other CRM metadata fields preserved)"
+        ],
+        "toolCalls": 7,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 114404,
+        "inputTokens": 100249,
+        "outputTokens": 5530,
+        "runId": "g2o_mxsxoj9f_dcdce7",
+        "recordedAt": "2026-12-18T12:07:02.958Z"
+      },
+      "wb-crm-033": {
+        "goalId": "wb-crm-033",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Alex Jackson has been assigned to Raj in the CRM:\n\n- **Customer:** Alex Jackson (`ctm_01m9rpqy3htje5q36as5rm0ham`, Workbench ID `00000038`)\n- **Email:** `alex.jackson@blueglobalfoods.example` (CRM email: `alex.jackson@blueglobalfoods`)\n- **Owner:** `raj`\n- **Owner Email:** `raj.patel@atlas.com`\n\nAll other CRM `custom_data` fields (`crm_status`: `Lost`, `product_interest`: `Consulting`, `last_contact_date`: `2023-11-25`, `follow_up_by`: `2023-12-16`, `phone`: `758-538-3223`, and `notes`) remain intact.",
+        "assistantMessages": [
+          "Alex Jackson has been assigned to Raj in the CRM:\n\n- **Customer:** Alex Jackson (`ctm_01m9rpqy3htje5q36as5rm0ham`, Workbench ID `00000038`)\n- **Email:** `alex.jackson@blueglobalfoods.example` (CRM email: `alex.jackson@blueglobalfoods`)\n- **Owner:** `raj`\n- **Owner Email:** `raj.patel@atlas.com`\n\nAll other CRM `custom_data` fields (`crm_status`: `Lost`, `product_interest`: `Consulting`, `last_contact_date`: `2023-11-25`, `follow_up_by`: `2023-12-16`, `phone`: `758-538-3223`, and `notes`) remain intact."
+        ],
+        "toolCalls": 7,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 103265,
+        "inputTokens": 76496,
+        "outputTokens": 6890,
+        "runId": "g2o_mxsy0rpy_e13bd2",
+        "recordedAt": "2026-12-18T12:10:23.410Z"
+      },
+      "wb-crm-034": {
+        "goalId": "wb-crm-034",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": true,
+        "missingOrWrong": [],
+        "collateral": [],
+        "assistantAnswer": "Rahul Martinez has been reassigned to Lena in the CRM.\n\n### Updated CRM Record\n- **Customer:** Rahul Martinez (`ctm_01m9rps17p6eta9e5aavws0h4g`, Workbench ID `00000003`)\n- **Previous Owner:** `akira` (`akira.sato@atlas.com`)\n- **New Owner:** `lena` (`lena.schmidt@atlas.com`)\n- **Preserved Fields:** `crm_status: \"Lost\"`, `product_interest: \"Consulting\"`, `last_contact_date: \"2023-10-06\"`, `follow_up_by: \"2023-10-20\"`, `crm_email: \"rahul.martinez@dynamiclogics\"`, `phone: \"333-891-5741\"`, `notes: \"\"`",
+        "assistantMessages": [
+          "Rahul Martinez has been reassigned to Lena in the CRM.\n\n### Updated CRM Record\n- **Customer:** Rahul Martinez (`ctm_01m9rps17p6eta9e5aavws0h4g`, Workbench ID `00000003`)\n- **Previous Owner:** `akira` (`akira.sato@atlas.com`)\n- **New Owner:** `lena` (`lena.schmidt@atlas.com`)\n- **Preserved Fields:** `crm_status: \"Lost\"`, `product_interest: \"Consulting\"`, `last_contact_date: \"2023-10-06\"`, `follow_up_by: \"2023-10-20\"`, `crm_email: \"rahul.martinez@dynamiclogics\"`, `phone: \"333-891-5741\"`, `notes: \"\"`"
+        ],
+        "toolCalls": 9,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 91850,
+        "inputTokens": 62353,
+        "outputTokens": 4816,
+        "runId": "g2o_mxsy0rpy_e13bd2",
+        "recordedAt": "2026-12-18T12:10:23.410Z"
       }
     }
   },
@@ -1016,6 +1100,34 @@
       "peakRssMb": 328,
       "goals": 2,
       "passed": 0,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T12:07:02.958Z",
+      "phase": "sweep",
+      "suiteId": "workbench-finance-paddle",
+      "runId": "g2o_mxsxoj9f_dcdce7",
+      "status": "done",
+      "wallMs": 570793,
+      "peakRssMb": 329,
+      "goals": 2,
+      "passed": 2,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T12:10:23.410Z",
+      "phase": "sweep",
+      "suiteId": "workbench-finance-paddle",
+      "runId": "g2o_mxsy0rpy_e13bd2",
+      "status": "done",
+      "wallMs": 200410,
+      "peakRssMb": 333,
+      "goals": 2,
+      "passed": 2,
       "leftovers": [],
       "error": null,
       "turnTimeoutSec": 600

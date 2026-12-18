@@ -1,6 +1,6 @@
 {
   "startedAt": "2026-12-17T06:19:57.753Z",
-  "updatedAt": "2026-12-18T12:05:37.594Z",
+  "updatedAt": "2026-12-18T12:11:08.135Z",
   "status": "running",
   "pauseReason": "Free disk 2083 MiB < 2500 MiB floor",
   "maxPeakRssMb": 360,
@@ -2367,6 +2367,52 @@
         "outputTokens": 10115,
         "runId": "g2o_mxsxqp2k_0ad08b",
         "recordedAt": "2026-12-18T12:05:37.594Z"
+      },
+      "litsearch-401": {
+        "goalId": "litsearch-401",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"explicit syntactic guidance for neural text generation\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Yes, several papers leverage explicit syntactic or grammatical rules (such as context-free grammars, constituency parse trees, or transition-based dependency syntax) to guide text generation. Here are the 5 most relevant papers, ordered by relevance:\n\n1. **Efficient Guided Generation for Large Language Models** (arXiv: `2307.09702`)\n   - Guides language model text generation explicitly using regular expressions and context-free grammars (CFGs), mapping grammar states onto token vocabulary masks during decoding with minimal runtime overhead.\n\n2. **Syntactic Control of Language Models by Posterior Inference** (arXiv: `2506.07154`)\n   - Enforces a user-specified constituency syntax structure (Penn Treebank parse tree) during natural language generation by combining Sequential Monte Carlo (SMC) posterior inference with a word-synchronous syntactic tagger.\n\n3. **Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning** (arXiv: `2305.13971`)\n   - Formulates NLP output spaces using formal context-free grammars (including input-dependent grammars) and uses an incremental parser as a completion engine at decoding time to guarantee generated text follows the specified syntactic rules.\n\n4. **Flexible and Efficient Grammar-Constrained Decoding** (arXiv: `2502.05111`)\n   - Guarantees that LLM outputs obey precise syntactic rules defined by a context-free grammar by aligning subword tokenizers with CFG terminals to compute sound token masks during generation.\n\n5. **Enhancing the Transformer Decoder with Transition-based Syntax** (arXiv: `2101.12640`)\n   - Explicitly integrates transition-based syntactic tree decoding (using Universal Dependencies) into the Transformer text decoder to guide generation and improve syntactic generalization.",
+        "assistantMessages": [
+          "Yes, several papers leverage explicit syntactic or grammatical rules (such as context-free grammars, constituency parse trees, or transition-based dependency syntax) to guide text generation. Here are the 5 most relevant papers, ordered by relevance:\n\n1. **Efficient Guided Generation for Large Language Models** (arXiv: `2307.09702`)\n   - Guides language model text generation explicitly using regular expressions and context-free grammars (CFGs), mapping grammar states onto token vocabulary masks during decoding with minimal runtime overhead.\n\n2. **Syntactic Control of Language Models by Posterior Inference** (arXiv: `2506.07154`)\n   - Enforces a user-specified constituency syntax structure (Penn Treebank parse tree) during natural language generation by combining Sequential Monte Carlo (SMC) posterior inference with a word-synchronous syntactic tagger.\n\n3. **Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning** (arXiv: `2305.13971`)\n   - Formulates NLP output spaces using formal context-free grammars (including input-dependent grammars) and uses an incremental parser as a completion engine at decoding time to guarantee generated text follows the specified syntactic rules.\n\n4. **Flexible and Efficient Grammar-Constrained Decoding** (arXiv: `2502.05111`)\n   - Guarantees that LLM outputs obey precise syntactic rules defined by a context-free grammar by aligning subword tokenizers with CFG terminals to compute sound token masks during generation.\n\n5. **Enhancing the Transformer Decoder with Transition-based Syntax** (arXiv: `2101.12640`)\n   - Explicitly integrates transition-based syntactic tree decoding (using Universal Dependencies) into the Transformer text decoder to guide generation and improve syntactic generalization."
+        ],
+        "toolCalls": 18,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 285273,
+        "inputTokens": 151797,
+        "outputTokens": 11523,
+        "runId": "g2o_mxsxyxul_abc9bd",
+        "recordedAt": "2026-12-18T12:11:08.135Z"
+      },
+      "litsearch-408": {
+        "goalId": "litsearch-408",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"darkbert: a language model for the dark side of the internet\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Yes — **DarkBERT** specifically crawls `.onion` domains on the Dark Web (starting from Ahmia and public onion domain lists) to build a corpus of ~6.1 million pages for pretraining a RoBERTa-based language model.\n\nHere are the most relevant papers (most relevant first), starting with the direct match followed by closely related works on Darknet NLP and cybersecurity/domain-pretrained language models:\n\n1. **DarkBERT: A Language Model for the Dark Side of the Internet** (arXiv: `2305.08596`)\n   - *Direct match:* Collects Dark Web text data by crawling Tor hidden services (`.onion` domains) seeded from Ahmia and public onion repositories, filters and preprocesses the pages to mask sensitive identifiers, and pretrains a RoBERTa-based language model (`s2w-ai/DarkBERT`) on the Dark Web corpus.\n\n2. **The Language of Legal and Illegal Activity on the Darknet** (arXiv: `1905.05543`)\n   - *Related Darknet NLP:* Analyzes textual data crawled from Darknet (`.onion`) sites and demonstrates the linguistic differences between Darknet text and Surface Web text that motivate Dark Web–specific language model pretraining.\n\n3. **DomURLs_BERT: Pre-trained BERT-based Model for Malicious Domains and URLs Detection and Classification** (arXiv: `2409.09143`)\n   - *Related malicious-domain PLM:* Pretrains a BERT-based encoder via Masked Language Modeling on a large multilingual corpus of URLs, domain names, and DGA datasets for malicious domain and URL detection.\n\n4. **CySecBERT: A Domain-Adapted Language Model for the Cybersecurity Domain** (arXiv: `2212.02974`)\n   - *Related cybersecurity PLM:* Continually pretrains BERT on cybersecurity corpora (blogs, advisories, vulnerability reports) for cyber threat intelligence tasks.\n\n5. **SecureBERT: A Domain-Specific Language Model for Cybersecurity** (arXiv: `2204.02685`)\n   - *Related cybersecurity PLM:* Adapts and pretrains a RoBERTa-based language model with a customized tokenizer on cybersecurity and cyber threat intelligence text corpora.",
+        "assistantMessages": [
+          "Yes — **DarkBERT** specifically crawls `.onion` domains on the Dark Web (starting from Ahmia and public onion domain lists) to build a corpus of ~6.1 million pages for pretraining a RoBERTa-based language model.\n\nHere are the most relevant papers (most relevant first), starting with the direct match followed by closely related works on Darknet NLP and cybersecurity/domain-pretrained language models:\n\n1. **DarkBERT: A Language Model for the Dark Side of the Internet** (arXiv: `2305.08596`)\n   - *Direct match:* Collects Dark Web text data by crawling Tor hidden services (`.onion` domains) seeded from Ahmia and public onion repositories, filters and preprocesses the pages to mask sensitive identifiers, and pretrains a RoBERTa-based language model (`s2w-ai/DarkBERT`) on the Dark Web corpus.\n\n2. **The Language of Legal and Illegal Activity on the Darknet** (arXiv: `1905.05543`)\n   - *Related Darknet NLP:* Analyzes textual data crawled from Darknet (`.onion`) sites and demonstrates the linguistic differences between Darknet text and Surface Web text that motivate Dark Web–specific language model pretraining.\n\n3. **DomURLs_BERT: Pre-trained BERT-based Model for Malicious Domains and URLs Detection and Classification** (arXiv: `2409.09143`)\n   - *Related malicious-domain PLM:* Pretrains a BERT-based encoder via Masked Language Modeling on a large multilingual corpus of URLs, domain names, and DGA datasets for malicious domain and URL detection.\n\n4. **CySecBERT: A Domain-Adapted Language Model for the Cybersecurity Domain** (arXiv: `2212.02974`)\n   - *Related cybersecurity PLM:* Continually pretrains BERT on cybersecurity corpora (blogs, advisories, vulnerability reports) for cyber threat intelligence tasks.\n\n5. **SecureBERT: A Domain-Specific Language Model for Cybersecurity** (arXiv: `2204.02685`)\n   - *Related cybersecurity PLM:* Adapts and pretrains a RoBERTa-based language model with a customized tokenizer on cybersecurity and cyber threat intelligence text corpora."
+        ],
+        "toolCalls": 20,
+        "toolErrors": 0,
+        "toolErrorPreview": null,
+        "latencyMs": 328671,
+        "inputTokens": 170348,
+        "outputTokens": 10734,
+        "runId": "g2o_mxsxyxul_abc9bd",
+        "recordedAt": "2026-12-18T12:11:08.135Z"
       }
     },
     "pubmedqa-pubmed": {},
@@ -3000,6 +3046,20 @@
       "runId": "g2o_mxsxqp2k_0ad08b",
       "status": "done",
       "wallMs": 384590,
+      "peakRssMb": 360,
+      "goals": 2,
+      "passed": 0,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T12:11:08.135Z",
+      "phase": "sweep",
+      "suiteId": "litsearch-huggingface",
+      "runId": "g2o_mxsxyxul_abc9bd",
+      "status": "done",
+      "wallMs": 330506,
       "peakRssMb": 360,
       "goals": 2,
       "passed": 0,
