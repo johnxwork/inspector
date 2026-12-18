@@ -1,9 +1,9 @@
 {
   "startedAt": "2026-12-17T06:19:57.753Z",
-  "updatedAt": "2026-12-18T11:46:35.453Z",
+  "updatedAt": "2026-12-18T11:51:23.976Z",
   "status": "running",
   "pauseReason": "Free disk 2083 MiB < 2500 MiB floor",
-  "maxPeakRssMb": 356,
+  "maxPeakRssMb": 357,
   "lastWatchdog": {
     "at": "2026-12-17T06:19:58.846Z",
     "diskAvailMb": 2083,
@@ -2185,6 +2185,52 @@
         "outputTokens": 18394,
         "runId": "g2o_mxsx4g5k_43aafc",
         "recordedAt": "2026-12-18T11:46:35.453Z"
+      },
+      "litsearch-305": {
+        "goalId": "litsearch-305",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"pp-rec: news recommendation with personalized user interest and time-aware news popularity\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are up to 5 relevant papers addressing personalized news recommendation methods that combine user preferences with current news popularity (ordered most relevant first):\n\n1. **PP-Rec: News Recommendation with Personalized User Interest and Time-aware News Popularity** (arXiv: `2106.01300`)\n   - Proposes a popularity-aware personalized news recommendation framework that jointly models personalized user interests and real-time, time-aware news popularity (combining content-based popularity prediction and recent click dynamics) via a popularity-aware user-news matching score.\n\n2. **A Contextual-Bandit Approach to Personalized News Article Recommendation** (arXiv: `1003.0146`)\n   - Introduces LinUCB for online personalized news recommendation, dynamically balancing individual user/article feature preferences against real-time click-through popularity of breaking and trending news stories.\n\n3. **Personalized News Recommendation Based on Click Behavior** *(no arXiv ID; Liu, Dolan, & Pedersen, IUI 2010)*\n   - Combines a Bayesian model of individual users' long-term topic preferences learned from click history with current public news popularity trends to generate personalized news suggestions.\n\n4. **LKPNR: LLM and KG for Personalized News Recommendation Framework** (arXiv: `2308.12028`)\n   - Integrates Large Language Models and Knowledge Graphs with neural news recommenders to capture rich user semantic preferences while balancing popular news items against cold-start and long-tail stories.\n\n5. **FeedRec: News Feed Recommendation with Various User Feedbacks** (arXiv: `2102.04903`)\n   - Models fine-grained user preferences from explicit and implicit news feed interactions to distinguish genuine user interest from surface click/exposure bias in dynamic news feeds.",
+        "assistantMessages": [
+          "Here are up to 5 relevant papers addressing personalized news recommendation methods that combine user preferences with current news popularity (ordered most relevant first):\n\n1. **PP-Rec: News Recommendation with Personalized User Interest and Time-aware News Popularity** (arXiv: `2106.01300`)\n   - Proposes a popularity-aware personalized news recommendation framework that jointly models personalized user interests and real-time, time-aware news popularity (combining content-based popularity prediction and recent click dynamics) via a popularity-aware user-news matching score.\n\n2. **A Contextual-Bandit Approach to Personalized News Article Recommendation** (arXiv: `1003.0146`)\n   - Introduces LinUCB for online personalized news recommendation, dynamically balancing individual user/article feature preferences against real-time click-through popularity of breaking and trending news stories.\n\n3. **Personalized News Recommendation Based on Click Behavior** *(no arXiv ID; Liu, Dolan, & Pedersen, IUI 2010)*\n   - Combines a Bayesian model of individual users' long-term topic preferences learned from click history with current public news popularity trends to generate personalized news suggestions.\n\n4. **LKPNR: LLM and KG for Personalized News Recommendation Framework** (arXiv: `2308.12028`)\n   - Integrates Large Language Models and Knowledge Graphs with neural news recommenders to capture rich user semantic preferences while balancing popular news items against cold-start and long-tail stories.\n\n5. **FeedRec: News Feed Recommendation with Various User Feedbacks** (arXiv: `2102.04903`)\n   - Models fine-grained user preferences from explicit and implicit news feed interactions to distinguish genuine user interest from surface click/exposure bias in dynamic news feeds."
+        ],
+        "toolCalls": 20,
+        "toolErrors": 5,
+        "toolErrorPreview": "Input validation error: Invalid arguments for tool hf_fs: operations: Invalid input: expected array, received undefined",
+        "latencyMs": 140874,
+        "inputTokens": 57711,
+        "outputTokens": 8097,
+        "runId": "g2o_mxsxagk9_c45bd6",
+        "recordedAt": "2026-12-18T11:51:23.976Z"
+      },
+      "litsearch-317": {
+        "goalId": "litsearch-317",
+        "status": "done",
+        "endReason": "max_turns",
+        "error": null,
+        "statePass": false,
+        "missingOrWrong": [
+          "paper not returned: \"contrastive attention for automatic chest x-ray report generation\""
+        ],
+        "collateral": [],
+        "assistantAnswer": "Here are 5 relevant papers from Hugging Face Papers, listed from most relevant first, that investigate applying contrastive techniques to distinguish normal from abnormal medical imagery for radiology report generation:\n\n1. **Weakly Supervised Contrastive Learning for Chest X-Ray Report Generation** (`arXiv:2109.12242`)\n   - Introduces a weakly supervised contrastive loss for chest X-ray report generation that contrasts target image–report representations against semantically similar hard-negative (e.g., normal or differing pathology) reports to overcome normal-finding bias and better capture clinical abnormalities.\n\n2. **MCL: Multi-view Enhanced Contrastive Learning for Chest X-ray Report Generation** (`arXiv:2411.10224`)\n   - Applies multi-view enhanced contrastive learning across chest X-ray views alongside patient-specific symptom signals to better isolate abnormal radiological regions from normal background anatomy during report generation.\n\n3. **Enhanced Contrastive Learning with Multi-view Longitudinal Data for Chest X-ray Report Generation** (`arXiv:2502.20056`)\n   - Proposes MLRG, an enhanced contrastive learning framework over multi-view and longitudinal chest X-rays that leverages spatiotemporal comparisons to distinguish newly developed or persistent abnormalities from normal anatomy when generating reports.\n\n4. **Dia-LLaMA: Towards Large Language Model-driven CT Report Generation** (`arXiv:2403.16386`)\n   - Uses a disease prototype memory bank with contrastive learning across normal and abnormal CT representations to emphasize subtle volumetric abnormalities and construct diagnostic guidance prompts for 3D CT report generation.\n\n5. **CWCD: Category-Wise Contrastive Decoding for Structured Medical Report Generation** (`arXiv:2604.10410`)\n   - Applies category-wise contrastive decoding with visual prompts during structured radiology report generation to better separate true abnormal findings from normal imagery and suppress spurious pathology hallucinations.",
+        "assistantMessages": [
+          "Here are 5 relevant papers from Hugging Face Papers, listed from most relevant first, that investigate applying contrastive techniques to distinguish normal from abnormal medical imagery for radiology report generation:\n\n1. **Weakly Supervised Contrastive Learning for Chest X-Ray Report Generation** (`arXiv:2109.12242`)\n   - Introduces a weakly supervised contrastive loss for chest X-ray report generation that contrasts target image–report representations against semantically similar hard-negative (e.g., normal or differing pathology) reports to overcome normal-finding bias and better capture clinical abnormalities.\n\n2. **MCL: Multi-view Enhanced Contrastive Learning for Chest X-ray Report Generation** (`arXiv:2411.10224`)\n   - Applies multi-view enhanced contrastive learning across chest X-ray views alongside patient-specific symptom signals to better isolate abnormal radiological regions from normal background anatomy during report generation.\n\n3. **Enhanced Contrastive Learning with Multi-view Longitudinal Data for Chest X-ray Report Generation** (`arXiv:2502.20056`)\n   - Proposes MLRG, an enhanced contrastive learning framework over multi-view and longitudinal chest X-rays that leverages spatiotemporal comparisons to distinguish newly developed or persistent abnormalities from normal anatomy when generating reports.\n\n4. **Dia-LLaMA: Towards Large Language Model-driven CT Report Generation** (`arXiv:2403.16386`)\n   - Uses a disease prototype memory bank with contrastive learning across normal and abnormal CT representations to emphasize subtle volumetric abnormalities and construct diagnostic guidance prompts for 3D CT report generation.\n\n5. **CWCD: Category-Wise Contrastive Decoding for Structured Medical Report Generation** (`arXiv:2604.10410`)\n   - Applies category-wise contrastive decoding with visual prompts during structured radiology report generation to better separate true abnormal findings from normal imagery and suppress spurious pathology hallucinations."
+        ],
+        "toolCalls": 20,
+        "toolErrors": 7,
+        "toolErrorPreview": "Input validation error: Invalid arguments for tool hf_fs: operations: Invalid input: expected array, received undefined",
+        "latencyMs": 287136,
+        "inputTokens": 70844,
+        "outputTokens": 17610,
+        "runId": "g2o_mxsxagk9_c45bd6",
+        "recordedAt": "2026-12-18T11:51:23.976Z"
       }
     },
     "pubmedqa-pubmed": {},
@@ -2763,6 +2809,20 @@
       "status": "done",
       "wallMs": 280437,
       "peakRssMb": 356,
+      "goals": 2,
+      "passed": 0,
+      "leftovers": [],
+      "error": null,
+      "turnTimeoutSec": 600
+    },
+    {
+      "at": "2026-12-18T11:51:23.976Z",
+      "phase": "sweep",
+      "suiteId": "litsearch-huggingface",
+      "runId": "g2o_mxsxagk9_c45bd6",
+      "status": "done",
+      "wallMs": 288495,
+      "peakRssMb": 357,
       "goals": 2,
       "passed": 0,
       "leftovers": [],
