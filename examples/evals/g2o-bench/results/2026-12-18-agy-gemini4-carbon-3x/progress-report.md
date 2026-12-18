@@ -1,6 +1,6 @@
 # G2O-Bench: `agy acp` × `gemini-4-carbon` (`medium`, `3×` planned) Progress Snapshot
 
-- **Snapshot generated:** 2026-12-18T12:16:33Z (latest manifest update: 2026-12-18T12:16:18.129Z)
+- **Snapshot generated:** 2026-12-18T12:17:49Z (latest manifest update: 2026-12-18T12:16:18.129Z)
 - **Harness & model:** `harness: "antigravity"` (`agy acp`), `agentModel: "gemini-4-carbon"`, `thoughtLevel: "medium"`, `maxPersonaTurns: 0`, `maxAgentSteps: 20`, `skipJudgeAndClassifier: true`
 - **Grading:** Deterministic `statePass` only (`traces/` saves full `assistantAnswer`, `assistantMessages`, and `toolCalls` for offline judging).
 - **Lineage:** Trial 1 resumes directly from [#130](https://github.com/hanxu12/inspector/pull/130) (preserving its 11 initial Carbon tasks verbatim in `manifests/` and `traces/`), recording new batches in this dedicated folder so `#130` remains untouched.
@@ -30,7 +30,7 @@
 
 ## Trace Files Included
 
-- `traces/g2o-paper-carbon-medium-a-answer-traces.jsonl`: 34 trace line(s)
+- `traces/g2o-paper-carbon-medium-a-answer-traces.jsonl`: 35 trace line(s)
 - `traces/g2o-paper-carbon-medium-b-answer-traces.jsonl`: 36 trace line(s)
 - `traces/g2o-paper-carbon-medium-b-paddle-answer-traces.jsonl`: 38 trace line(s)
 - `traces/g2o-paper-carbon-medium-c-answer-traces.jsonl`: 39 trace line(s)
